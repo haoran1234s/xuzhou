@@ -1,0 +1,2697 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>彭城 · 寻汉记｜徐州三日典藏路书（2027 元旦商业定制版）</title>
+<style>
+/* ==================== 设计令牌（大汉朱砂 × 彭城山水 × 纸感杂志） ==================== */
+:root{
+  --bg:#f8f3ea;
+  --bg-soft:#f1e9dc;
+  --card:#ffffff;
+  --card-translucent:rgba(255,255,255,.86);
+  --nav-bg:rgba(248,243,234,.84);
+  --ink:#1e1916;
+  --ink-2:#4a4039;
+  --sub:#76685d;
+  --main:#9e2b25;
+  --main-soft:#f6e6e4;
+  --main-deep:#7b1f1a;
+  --gold:#b8842c;
+  --gold-soft:#faf0dc;
+  --teal:#28505c;
+  --teal-soft:#e7f0f2;
+  --ok:#2e6f4a;
+  --ok-soft:#e7f3ec;
+  --warn:#9d6209;
+  --warn-soft:#fff5de;
+  --warn-border:#e6bd64;
+  --alert-soft:#fce9e7;
+  --alert-border:#d46357;
+  --line:#e5daca;
+  --line-strong:#d4c4ae;
+  --shadow-sm:0 2px 10px rgba(42,28,18,.045);
+  --shadow-md:0 10px 30px rgba(42,28,18,.08);
+  --shadow-lg:0 22px 54px rgba(42,28,18,.14);
+  --radius-sm:10px;
+  --radius-md:16px;
+  --radius-lg:22px;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",Georgia,serif;
+  --sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+}
+html.dark{
+  --bg:#131110;
+  --bg-soft:#1d1a18;
+  --card:#201c19;
+  --card-translucent:rgba(32,28,25,.88);
+  --nav-bg:rgba(19,17,16,.86);
+  --ink:#f2eae2;
+  --ink-2:#cfc4b9;
+  --sub:#9e9185;
+  --main:#e16f65;
+  --main-soft:#3b2321;
+  --main-deep:#ff9086;
+  --gold:#e0b059;
+  --gold-soft:#332818;
+  --teal:#7eb4c4;
+  --teal-soft:#1a2b30;
+  --ok:#73c293;
+  --ok-soft:#192c22;
+  --warn:#f0b85d;
+  --warn-soft:#322514;
+  --warn-border:#8a6220;
+  --alert-soft:#3b1f1c;
+  --alert-border:#9e4239;
+  --line:#342e29;
+  --line-strong:#4a4139;
+  --shadow-sm:0 2px 10px rgba(0,0,0,.28);
+  --shadow-md:0 10px 30px rgba(0,0,0,.38);
+  --shadow-lg:0 22px 54px rgba(0,0,0,.5);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font:15px/1.68 var(--sans);
+  overflow-x:hidden;
+  max-width:100vw;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 10% -5%, rgba(158,43,37,.055), transparent 60%),
+    radial-gradient(ellipse 70% 45% at 95% 5%, rgba(184,132,44,.055), transparent 58%);
+  min-height:100vh;
+}
+button,input{font-family:inherit}
+img{display:block;max-width:100%}
+.tabular{font-variant-numeric:tabular-nums}
+.container{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* ==================== 顶部杂志封面 Hero ==================== */
+.hero{
+  position:relative;
+  padding:28px 0 22px;
+  border-bottom:1px solid var(--line);
+  background:linear-gradient(180deg, var(--bg-soft) 0%, var(--bg) 100%);
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);
+  gap:28px;
+  align-items:stretch;
+}
+.hero-editorial{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:10px 4px 4px;
+}
+.eyebrow-row{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:10px;
+  margin-bottom:16px;
+}
+.seal{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:3px 9px;
+  background:var(--main);
+  color:#fff;
+  border-radius:4px;
+  font-family:var(--serif);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:2px;
+  box-shadow:0 3px 10px rgba(158,43,37,.24);
+}
+.issue-meta{
+  font-size:12px;
+  letter-spacing:1.4px;
+  color:var(--sub);
+  text-transform:uppercase;
+}
+.hero-title{
+  font-family:var(--serif);
+  font-size:clamp(34px,4.8vw,56px);
+  line-height:1.12;
+  letter-spacing:2px;
+  color:var(--ink);
+  font-weight:700;
+}
+.hero-title .accent{color:var(--main)}
+.hero-subtitle{
+  margin-top:14px;
+  font-size:15.5px;
+  color:var(--ink-2);
+  max-width:560px;
+  line-height:1.75;
+}
+.hero-kpi-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+  margin:22px 0 18px;
+}
+.kpi{
+  background:var(--card-translucent);
+  border:1px solid var(--line);
+  border-radius:var(--radius-sm);
+  padding:11px 13px;
+  box-shadow:var(--shadow-sm);
+  backdrop-filter:blur(8px);
+}
+.kpi-label{
+  font-size:11.5px;
+  color:var(--sub);
+  letter-spacing:.6px;
+  margin-bottom:3px;
+  display:flex;
+  align-items:center;
+  gap:5px;
+}
+.kpi-val{
+  font-size:14px;
+  font-weight:700;
+  color:var(--ink);
+  line-height:1.38;
+}
+.kpi-val.danger{color:var(--main)}
+.kpi-sub{font-size:11.5px;color:var(--sub);margin-top:2px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:9px 18px;
+  border-radius:999px;
+  font-size:13.5px;
+  font-weight:600;
+  border:1px solid transparent;
+  cursor:pointer;
+  transition:transform .16s ease, box-shadow .16s ease, background .16s ease;
+  text-decoration:none;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{
+  background:var(--main);
+  color:#fff;
+  box-shadow:0 6px 18px rgba(158,43,37,.22);
+}
+.btn-primary:hover{background:var(--main-deep);box-shadow:0 8px 22px rgba(158,43,37,.3)}
+.btn-outline{
+  background:var(--card);
+  color:var(--ink);
+  border-color:var(--line-strong);
+}
+.btn-outline:hover{border-color:var(--main);color:var(--main)}
+.hero-cover-wrap{
+  min-width:0;
+  position:relative;
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);
+  background:#231b17;
+  min-height:380px;
+  max-height:470px;
+  cursor:zoom-in;
+}
+.hero-cover-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 55%;
+  transition:transform .7s ease;
+}
+.hero-cover-wrap:hover img{transform:scale(1.03)}
+.hero-cover-scrim{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg, rgba(16,12,10,.06) 0%, rgba(16,12,10,.05) 50%, rgba(16,12,10,.72) 100%);
+  pointer-events:none;
+}
+.hero-cover-badge{
+  position:absolute;
+  top:14px;
+  right:14px;
+  padding:5px 11px;
+  border-radius:999px;
+  background:rgba(19,15,12,.62);
+  color:#f9efe4;
+  font-size:11.5px;
+  letter-spacing:1px;
+  backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-cover-caption{
+  position:absolute;
+  left:18px;
+  right:18px;
+  bottom:16px;
+  color:#fff;
+  pointer-events:none;
+}
+.hero-cover-caption .loc{
+  font-size:11.5px;
+  letter-spacing:1.8px;
+  color:rgba(255,235,205,.92);
+  margin-bottom:3px;
+}
+.hero-cover-caption .quote{
+  font-family:var(--serif);
+  font-size:18px;
+  letter-spacing:.8px;
+  text-shadow:0 2px 10px rgba(0,0,0,.45);
+}
+
+/* ==================== 吸顶毛玻璃导航栏 ==================== */
+.nav-bar{
+  position:sticky;
+  top:0;
+  z-index:40;
+  background:var(--nav-bg);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  min-height:54px;
+}
+.nav-tabs{
+  display:flex;
+  gap:4px;
+  overflow-x:auto;
+  scrollbar-width:none;
+  padding:6px 0;
+  flex:1;
+}
+.nav-tabs::-webkit-scrollbar{display:none}
+.nav-tab{
+  position:relative;
+  border:0;
+  background:none;
+  color:var(--sub);
+  font-size:13.5px;
+  font-weight:500;
+  padding:8px 13px;
+  border-radius:999px;
+  cursor:pointer;
+  white-space:nowrap;
+  transition:all .16s ease;
+}
+.nav-tab:hover{color:var(--ink);background:var(--bg-soft)}
+.nav-tab.on{
+  color:#fff;
+  background:var(--main);
+  font-weight:600;
+  box-shadow:0 4px 12px rgba(158,43,37,.22);
+}
+.nav-tools{display:flex;gap:6px;flex-shrink:0}
+.icon-btn{
+  border:1px solid var(--line);
+  background:var(--card);
+  color:var(--ink-2);
+  border-radius:999px;
+  height:34px;
+  padding:0 11px;
+  font-size:12.5px;
+  cursor:pointer;
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  transition:all .16s ease;
+}
+.icon-btn:hover{border-color:var(--main);color:var(--main)}
+
+/* ==================== 主体板块与排版节奏 ==================== */
+main{padding:26px 0 64px}
+.view{display:none;animation:fadeUp .28s ease}
+.view.on{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+.sec-head{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:10px;
+  margin-bottom:18px;
+}
+.sec-title{
+  font-family:var(--serif);
+  font-size:24px;
+  color:var(--ink);
+  letter-spacing:.6px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.sec-title::before{
+  content:"";
+  width:5px;
+  height:22px;
+  border-radius:3px;
+  background:linear-gradient(180deg, var(--main), var(--gold));
+  display:inline-block;
+}
+.sec-desc{font-size:13.5px;color:var(--sub);margin-top:3px}
+
+/* 通用卡片 */
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  padding:18px 20px;
+  box-shadow:var(--shadow-sm);
+  margin-bottom:16px;
+}
+.card-title{
+  font-family:var(--serif);
+  font-size:17.5px;
+  margin-bottom:8px;
+  color:var(--ink);
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.alert-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+  margin-bottom:18px;
+}
+.banner{
+  border-radius:var(--radius-md);
+  padding:15px 18px;
+  border:1px solid;
+  font-size:13.5px;
+  line-height:1.68;
+}
+.banner h3{
+  font-size:15px;
+  margin-bottom:5px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+}
+.banner.danger{background:var(--alert-soft);border-color:var(--alert-border)}
+.banner.danger h3{color:var(--main)}
+.banner.warn{background:var(--warn-soft);border-color:var(--warn-border)}
+.banner.warn h3{color:var(--warn)}
+.banner.teal{background:var(--teal-soft);border-color:rgba(40,80,92,.28)}
+.banner.teal h3{color:var(--teal)}
+.banner.gold{background:var(--gold-soft);border-color:rgba(184,132,44,.32)}
+.banner.gold h3{color:var(--gold)}
+.banner ul{margin:6px 0 0 18px}
+.banner li{margin-bottom:3px}
+
+/* 气象仪表盘 */
+.wx-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+  margin-bottom:18px;
+}
+.wx-card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  padding:15px 16px;
+  box-shadow:var(--shadow-sm);
+  display:flex;
+  flex-direction:column;
+  gap:7px;
+}
+.wx-top{display:flex;justify-content:space-between;align-items:center}
+.wx-day{font-weight:700;font-size:14px}
+.wx-cond{
+  font-size:12px;
+  padding:2px 9px;
+  border-radius:999px;
+  background:var(--teal-soft);
+  color:var(--teal);
+  font-weight:600;
+}
+.wx-cond.cold{background:var(--alert-soft);color:var(--main)}
+.wx-cond.sun{background:var(--gold-soft);color:var(--gold)}
+.wx-temp{
+  font-family:var(--serif);
+  font-size:26px;
+  font-weight:700;
+  color:var(--ink);
+}
+.wx-bar{
+  height:7px;
+  border-radius:999px;
+  background:var(--bg-soft);
+  position:relative;
+  overflow:hidden;
+}
+.wx-bar span{
+  position:absolute;
+  top:0;bottom:0;
+  border-radius:999px;
+  background:linear-gradient(90deg, #3c78a8, #d9822b);
+}
+.wx-bar-scale{
+  display:flex;
+  justify-content:space-between;
+  font-size:10.5px;
+  color:var(--sub);
+  opacity:.78;
+  margin-top:-3px;
+}
+
+/* ==================== 交互式手绘路线地图 ==================== */
+.map-shell{
+  display:grid;
+  grid-template-columns:minmax(0,1.38fr) minmax(0,.62fr);
+  gap:16px;
+  margin-bottom:18px;
+}
+.map-shell > *, .strategy-hero > *, .budget-shell > *, .ticket-grid > *, .alert-grid > *, .wx-grid > *, .overview-days > *, .strategy-days > *, .shop-grid > *, .dish-grid > *, .rb-grid > *{
+  min-width:0;
+}
+.map-stage{
+  position:relative;
+  border-radius:var(--radius-md);
+  overflow:hidden;
+  border:1px solid var(--line-strong);
+  background:#f7f2e8;
+  box-shadow:var(--shadow-md);
+  aspect-ratio:1672 / 941;
+}
+html.dark .map-stage{background:#1b1815}
+.map-stage-bg{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  opacity:.95;
+}
+html.dark .map-stage-bg{opacity:.42;filter:brightness(.72) saturate(.75)}
+.map-stage-overlay{
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at center, transparent 58%, rgba(248,243,234,.08) 100%);
+  pointer-events:none;
+}
+html.dark .map-stage-overlay{
+  background:linear-gradient(135deg, rgba(20,17,15,.42), rgba(20,17,15,.18));
+}
+.map-toolbar{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  margin-bottom:10px;
+}
+.map-chip{
+  border:1px solid var(--line-strong);
+  background:rgba(255,255,255,.9);
+  color:var(--ink);
+  font-size:12px;
+  font-weight:600;
+  padding:5px 11px;
+  border-radius:999px;
+  cursor:pointer;
+  backdrop-filter:blur(6px);
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  transition:all .15s ease;
+}
+html.dark .map-chip{background:rgba(32,28,25,.9);color:var(--ink)}
+.map-chip i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.map-chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+html.dark .map-chip.on{background:var(--main);border-color:var(--main)}
+.map-svg{
+  position:relative;
+  z-index:2;
+  width:100%;
+  height:100%;
+}
+.map-legend{
+  position:absolute;
+  bottom:10px;
+  left:12px;
+  font-size:11px;
+  color:var(--ink-2);
+  background:rgba(255,255,255,.84);
+  padding:4px 10px;
+  border-radius:999px;
+  border:1px solid var(--line);
+  z-index:3;
+  backdrop-filter:blur(4px);
+}
+html.dark .map-legend{background:rgba(24,20,18,.84);color:var(--ink-2)}
+.map-node{cursor:pointer;transition:transform .16s ease}
+.map-node:hover circle.dot{transform-origin:center;filter:drop-shadow(0 0 8px rgba(158,43,37,.45))}
+.map-panel{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  padding:18px;
+  box-shadow:var(--shadow-sm);
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.map-panel-tag{
+  display:inline-block;
+  font-size:11.5px;
+  font-weight:700;
+  padding:2px 9px;
+  border-radius:999px;
+  color:#fff;
+  margin-bottom:8px;
+}
+.map-panel h3{
+  font-family:var(--serif);
+  font-size:20px;
+  margin-bottom:6px;
+}
+.map-panel-meta{font-size:12.5px;color:var(--sub);margin-bottom:10px}
+.map-panel-body{font-size:13.5px;color:var(--ink-2);line-height:1.68;margin-bottom:12px}
+.map-panel-food{
+  background:var(--bg-soft);
+  border-radius:var(--radius-sm);
+  padding:10px 12px;
+  font-size:12.5px;
+  color:var(--ink-2);
+  border-left:3px solid var(--gold);
+  margin-bottom:12px;
+}
+
+/* 三日总览 & 地铁勘误表 */
+.overview-days{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+  margin-bottom:18px;
+}
+.oday{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  overflow:hidden;
+  box-shadow:var(--shadow-sm);
+  cursor:pointer;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.oday:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
+.oday-img{position:relative;aspect-ratio:16 / 10;overflow:hidden;background:#2a221d}
+.oday-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.oday:hover .oday-img img{transform:scale(1.05)}
+.oday-daybadge{
+  position:absolute;
+  top:10px;left:10px;
+  background:rgba(20,14,12,.72);
+  color:#fff;
+  font-size:11.5px;
+  font-weight:700;
+  padding:3px 10px;
+  border-radius:999px;
+  backdrop-filter:blur(6px);
+}
+.oday-body{padding:14px 15px}
+.oday-body h3{font-family:var(--serif);font-size:16.5px;margin-bottom:5px}
+.oday-body p{font-size:13px;color:var(--sub);line-height:1.62}
+
+/* 通用标签与导航按钮 */
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0}
+.tag{
+  display:inline-flex;
+  align-items:center;
+  padding:2px 8px;
+  border-radius:6px;
+  font-size:11.5px;
+  font-weight:500;
+  background:var(--bg-soft);
+  color:var(--ink-2);
+  border:1px solid var(--line);
+}
+.tag.em{background:var(--main);color:#fff;border-color:var(--main)}
+.tag.gold{background:var(--gold-soft);color:var(--gold);border-color:rgba(184,132,44,.25)}
+.tag.teal{background:var(--teal-soft);color:var(--teal);border-color:rgba(40,80,92,.25)}
+.tag.ok{background:var(--ok-soft);color:var(--ok);border-color:rgba(46,111,74,.25)}
+.tag.warn{background:var(--warn-soft);color:var(--warn);border-color:var(--warn-border)}
+.links{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+a.go, button.go{
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  padding:5px 12px;
+  border-radius:999px;
+  font-size:12.5px;
+  font-weight:600;
+  text-decoration:none;
+  border:1px solid var(--main);
+  color:var(--main);
+  background:transparent;
+  cursor:pointer;
+  transition:all .15s ease;
+}
+a.go:hover, button.go:hover{background:var(--main);color:#fff}
+a.go.soft, button.go.soft{border-color:var(--line-strong);color:var(--ink-2)}
+a.go.soft:hover, button.go.soft:hover{border-color:var(--ink);background:var(--ink);color:#fff}
+
+/* 筛选条与搜索 */
+.filter-bar{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:16px;
+}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pill{
+  border:1px solid var(--line-strong);
+  background:var(--card);
+  color:var(--ink-2);
+  padding:6px 13px;
+  border-radius:999px;
+  font-size:13px;
+  font-weight:500;
+  cursor:pointer;
+  transition:all .15s ease;
+}
+.pill:hover{border-color:var(--main);color:var(--main)}
+.pill.on{
+  background:var(--main);
+  border-color:var(--main);
+  color:#fff;
+  font-weight:600;
+}
+.search-input{
+  border:1px solid var(--line-strong);
+  background:var(--card);
+  color:var(--ink);
+  border-radius:999px;
+  padding:7px 14px;
+  font-size:13px;
+  min-width:210px;
+  outline:none;
+}
+.search-input:focus{border-color:var(--main);box-shadow:0 0 0 3px var(--main-soft)}
+
+/* ==================== 多套攻略切换器 ==================== */
+.strategy-hero{
+  display:grid;
+  grid-template-columns:.88fr 1.12fr;
+  gap:20px;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  box-shadow:var(--shadow-md);
+  margin-bottom:18px;
+}
+.strategy-img{position:relative;min-height:240px;cursor:zoom-in;background:#241c18}
+.strategy-img img{width:100%;height:100%;object-fit:cover}
+.strategy-meta{padding:20px 22px;display:flex;flex-direction:column;justify-content:space-between}
+.strategy-meta h3{font-family:var(--serif);font-size:23px;margin-bottom:6px}
+.meter-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px 18px;
+  margin:14px 0;
+}
+.meter{font-size:12px;color:var(--sub)}
+.meter-head{display:flex;justify-content:space-between;margin-bottom:4px;color:var(--ink-2);font-weight:600}
+.meter-track{height:6px;background:var(--bg-soft);border-radius:999px;overflow:hidden}
+.meter-fill{height:100%;border-radius:999px;background:linear-gradient(90deg, var(--main), var(--gold))}
+.strategy-days{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+}
+.sday-card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  padding:16px 17px;
+  box-shadow:var(--shadow-sm);
+}
+.sday-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  padding-bottom:9px;
+  margin-bottom:10px;
+  border-bottom:1px dashed var(--line-strong);
+}
+.sday-head b{font-family:var(--serif);font-size:17px;color:var(--main)}
+.sday-head span{font-size:12px;color:var(--sub)}
+.sitem{
+  display:grid;
+  grid-template-columns:78px 1fr;
+  gap:8px;
+  padding:6px 0;
+  font-size:13px;
+  border-bottom:1px solid var(--bg-soft);
+}
+.sitem:last-child{border-bottom:0}
+.sitem-t{color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums;font-size:12px;padding-top:2px}
+
+/* ==================== 逐日详单时间轴 ==================== */
+.timeline{position:relative;padding-left:24px}
+.timeline::before{
+  content:"";
+  position:absolute;
+  left:7px;
+  top:10px;
+  bottom:10px;
+  width:2px;
+  background:linear-gradient(180deg, var(--main), var(--gold), var(--teal));
+  border-radius:2px;
+  opacity:.42;
+}
+.tcard{
+  position:relative;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  margin-bottom:16px;
+  box-shadow:var(--shadow-sm);
+  overflow:hidden;
+}
+.tcard::before{
+  content:"";
+  position:absolute;
+  left:-22px;
+  top:22px;
+  width:12px;
+  height:12px;
+  border-radius:50%;
+  background:var(--main);
+  border:3px solid var(--bg);
+  box-shadow:0 0 0 1px var(--main);
+}
+.tcard-inner{display:grid;grid-template-columns:1fr;gap:0}
+.tcard-inner.with-photo{grid-template-columns:288px 1fr}
+.tcard-photo{position:relative;aspect-ratio:3 / 2;min-height:192px;background:#231b17;cursor:zoom-in;overflow:hidden;align-self:stretch}
+.tcard-photo img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .45s ease}
+.tcard-photo:hover img{transform:scale(1.04)}
+.tcard-body{padding:16px 19px}
+.tcard-time{font-size:13px;font-weight:700;color:var(--main);letter-spacing:.3px;margin-bottom:3px}
+.tcard-body h3{font-family:var(--serif);font-size:19px;margin-bottom:4px}
+.tcard-text{font-size:13.8px;color:var(--ink-2);line-height:1.72;margin-top:6px}
+.transit-box{
+  margin-top:10px;
+  padding:9px 12px;
+  border-radius:var(--radius-sm);
+  background:var(--bg-soft);
+  font-size:12.8px;
+  color:var(--ink-2);
+  border-left:3px solid var(--teal);
+}
+.review-split{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+  margin-top:10px;
+}
+.rbox{
+  padding:8px 11px;
+  border-radius:var(--radius-sm);
+  font-size:12.3px;
+  line-height:1.58;
+}
+.rbox.pro{background:var(--ok-soft);color:var(--ink-2);border:1px solid rgba(46,111,74,.18)}
+.rbox.con{background:var(--warn-soft);color:var(--ink-2);border:1px solid rgba(157,98,9,.22)}
+.rbox b{display:block;font-size:11.5px;margin-bottom:2px}
+.rbox.pro b{color:var(--ok)}
+.rbox.con b{color:var(--warn)}
+.nearby-strip{
+  margin-top:10px;
+  padding:8px 12px;
+  border-radius:var(--radius-sm);
+  background:var(--gold-soft);
+  font-size:12.5px;
+  color:var(--ink-2);
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  align-items:center;
+  justify-content:space-between;
+}
+
+/* ==================== 随路吃 & 美食画廊 ==================== */
+.food-gallery{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:10px;
+  margin-bottom:20px;
+}
+.fg-item{
+  position:relative;
+  border-radius:var(--radius-md);
+  overflow:hidden;
+  aspect-ratio:3 / 2;
+  box-shadow:var(--shadow-sm);
+  cursor:zoom-in;
+  border:1px solid var(--line);
+  background:#221a16;
+}
+.fg-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.fg-item:hover img{transform:scale(1.06)}
+.fg-cap{
+  position:absolute;
+  inset:auto 0 0 0;
+  padding:22px 10px 9px;
+  background:linear-gradient(180deg,transparent,rgba(15,10,8,.82));
+  color:#fff;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.3px;
+}
+.shop-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+}
+.shop-card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  padding:16px 17px;
+  box-shadow:var(--shadow-sm);
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.shop-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.shop-top h4{font-family:var(--serif);font-size:17px;line-height:1.35}
+.shop-zone{
+  font-size:11px;
+  font-weight:600;
+  padding:2px 8px;
+  border-radius:999px;
+  background:var(--teal-soft);
+  color:var(--teal);
+  white-space:nowrap;
+}
+.shop-sub{font-size:12.3px;color:var(--sub);margin:4px 0 8px}
+.shop-must{
+  font-size:13px;
+  color:var(--ink);
+  background:var(--bg-soft);
+  padding:7px 10px;
+  border-radius:8px;
+  margin-bottom:8px;
+}
+.shop-bars{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+  margin:6px 0 8px;
+}
+.sbar{font-size:11px;color:var(--sub)}
+.sbar-track{height:5px;background:var(--bg-soft);border-radius:999px;overflow:hidden;margin-top:3px}
+.sbar-track i{display:block;height:100%;border-radius:999px}
+
+/* 不可错失美味卡片 */
+.dish-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+}
+.dish-card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  padding:16px 17px;
+  box-shadow:var(--shadow-sm);
+  display:grid;
+  grid-template-columns:1fr;
+  gap:10px;
+}
+.dish-card.featured{grid-template-columns:180px 1fr;gap:14px;align-items:start}
+.dish-thumb{
+  border-radius:var(--radius-sm);
+  overflow:hidden;
+  aspect-ratio:3 / 2;
+  background:#221a16;
+  cursor:zoom-in;
+}
+.dish-thumb img{width:100%;height:100%;object-fit:cover}
+.dish-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.dish-head h4{font-family:var(--serif);font-size:17.5px}
+.dish-rank{
+  font-family:var(--serif);
+  font-size:12px;
+  font-weight:700;
+  color:var(--gold);
+  background:var(--gold-soft);
+  padding:2px 8px;
+  border-radius:999px;
+  white-space:nowrap;
+}
+.dish-stars{color:var(--gold);font-size:12.5px;letter-spacing:1px}
+.dish-tip{
+  font-size:12.3px;
+  color:var(--warn);
+  background:var(--warn-soft);
+  border-radius:8px;
+  padding:6px 10px;
+  border:1px solid rgba(157,98,9,.18);
+}
+
+/* ==================== 口碑红黑榜 ==================== */
+.rb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:18px}
+.rb-card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  padding:16px 17px;
+  box-shadow:var(--shadow-sm);
+}
+.rb-card h4{font-family:var(--serif);font-size:17px;margin-bottom:4px;display:flex;justify-content:space-between;align-items:center}
+.rb-solve{
+  margin-top:9px;
+  padding:7px 11px;
+  border-radius:8px;
+  background:var(--teal-soft);
+  font-size:12.5px;
+  color:var(--ink-2);
+}
+
+/* ==================== 仿真高铁票卡 & 预算 & 清单 ==================== */
+.ticket-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px}
+.ticket{
+  position:relative;
+  background:var(--card);
+  border:1px solid var(--line-strong);
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  box-shadow:var(--shadow-md);
+}
+.ticket-head{
+  padding:11px 18px;
+  background:linear-gradient(90deg, var(--main), #b94339);
+  color:#fff;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:.6px;
+}
+.ticket-head.ret{background:linear-gradient(90deg, var(--teal), #396e7d)}
+.ticket-body{padding:18px 20px}
+.ticket-route{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding-bottom:14px;
+  border-bottom:2px dashed var(--line-strong);
+  margin-bottom:12px;
+}
+.t-station{min-width:90px}
+.t-station.right{text-align:right}
+.t-time{font-family:var(--serif);font-size:28px;font-weight:700;line-height:1.1}
+.t-city{font-size:14px;font-weight:700;margin-top:3px}
+.t-mid{flex:1;text-align:center;font-size:12px;color:var(--sub)}
+.t-mid b{display:block;font-size:15px;color:var(--ink);letter-spacing:1px}
+.t-line{height:2px;background:var(--line-strong);margin:5px 8px;position:relative}
+.t-line::after{content:"▸";position:absolute;right:-6px;top:-9px;color:var(--main);font-size:13px}
+.ticket-seats{width:100%;border-collapse:collapse;font-size:13px}
+.ticket-seats td{padding:5px 2px;border-bottom:1px solid var(--bg-soft)}
+.ticket-seats tr:last-child td{border-bottom:0}
+.ticket-seats td:last-child{text-align:right;font-weight:700;color:var(--main)}
+.ticket-foot{
+  margin-top:10px;
+  padding:8px 11px;
+  border-radius:8px;
+  background:var(--alert-soft);
+  font-size:12.2px;
+  color:var(--main);
+  font-weight:600;
+}
+
+/* 表格 */
+.data-table{width:100%;border-collapse:collapse;font-size:13.2px}
+.data-table th{
+  text-align:left;
+  font-size:12px;
+  color:var(--sub);
+  font-weight:600;
+  padding:9px 8px;
+  border-bottom:2px solid var(--line-strong);
+  background:var(--bg-soft);
+}
+.data-table td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.data-table tr:last-child td{border-bottom:0}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-sm)}
+
+/* 预算计算器 */
+.budget-shell{display:grid;grid-template-columns:1.25fr .75fr;gap:16px;margin-bottom:18px}
+.budget-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding:10px 0;
+  border-bottom:1px solid var(--line);
+  font-size:13.5px;
+}
+.budget-row:last-child{border-bottom:0}
+.budget-row label{display:flex;align-items:flex-start;gap:9px;cursor:pointer;flex:1}
+.budget-row input[type=checkbox]{margin-top:3px;width:16px;height:16px;accent-color:var(--main);flex-shrink:0}
+.budget-summary{
+  background:linear-gradient(155deg, #241d19, #3b221e);
+  color:#f9f1e7;
+  border-radius:var(--radius-md);
+  padding:22px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  box-shadow:var(--shadow-md);
+}
+.budget-summary small{color:rgba(249,241,231,.72);font-size:12.5px}
+.bs-big{font-family:var(--serif);font-size:36px;font-weight:700;color:#f3cb7d;margin:6px 0}
+.bs-per{font-size:14.5px;color:#fff;padding-top:12px;border-top:1px solid rgba(255,255,255,.16);margin-top:10px}
+
+/* 行前清单 */
+.progress-bar{height:8px;background:var(--bg-soft);border-radius:999px;overflow:hidden;margin:10px 0 14px}
+.progress-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--main),var(--gold));border-radius:999px;transition:width .25s ease}
+.check-item{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  padding:10px 4px;
+  border-bottom:1px solid var(--line);
+  cursor:pointer;
+  font-size:13.8px;
+}
+.check-item:last-child{border-bottom:0}
+.check-item input{margin-top:4px;width:17px;height:17px;accent-color:var(--main);flex-shrink:0}
+.check-item.done span{text-decoration:line-through;color:var(--sub)}
+
+/* 灯箱 */
+.lightbox{
+  position:fixed;
+  inset:0;
+  z-index:100;
+  background:rgba(10,8,7,.9);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+  cursor:zoom-out;
+  backdrop-filter:blur(6px);
+}
+.lightbox.on{display:flex}
+.lightbox img{max-width:92vw;max-height:84vh;border-radius:12px;box-shadow:0 24px 64px rgba(0,0,0,.6)}
+.lightbox-cap{
+  position:fixed;
+  bottom:22px;
+  left:50%;
+  transform:translateX(-50%);
+  color:#f4ece1;
+  font-size:13.5px;
+  background:rgba(20,16,14,.72);
+  padding:6px 16px;
+  border-radius:999px;
+}
+
+/* 回到顶部 & 页脚 */
+.back-top{
+  position:fixed;
+  right:18px;
+  bottom:22px;
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  border:1px solid var(--line-strong);
+  background:var(--card-translucent);
+  color:var(--ink);
+  box-shadow:var(--shadow-md);
+  cursor:pointer;
+  font-size:17px;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .2s ease;
+  backdrop-filter:blur(8px);
+  z-index:35;
+}
+.back-top.on{opacity:1;pointer-events:auto}
+footer{
+  border-top:1px solid var(--line);
+  padding:22px 0 36px;
+  font-size:12.5px;
+  color:var(--sub);
+  text-align:center;
+  line-height:1.8;
+}
+
+/* 响应式 */
+.wx-note{font-size:12.5px;color:var(--sub);line-height:1.55}
+@media(max-width:960px){
+  .hero-grid,.map-shell,.strategy-hero,.budget-shell,.ticket-grid,.alert-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-cover-wrap{max-height:360px;min-height:280px}
+  .overview-days,.strategy-days,.wx-grid{grid-template-columns:minmax(0,1fr)}
+  .food-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .shop-grid,.dish-grid,.rb-grid{grid-template-columns:minmax(0,1fr)}
+  .tcard-inner.with-photo{grid-template-columns:minmax(0,1fr)}
+  .tcard-photo{max-height:240px}
+  .dish-card.featured{grid-template-columns:110px minmax(0,1fr)}
+}
+@media(max-width:600px){
+  .container{padding:0 14px}
+  .hero-kpi-grid{grid-template-columns:1fr}
+  .review-split{grid-template-columns:1fr}
+  .food-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nav-tab{padding:7px 10px;font-size:12.8px}
+  .icon-btn span.hide-sm{display:none}
+  .meter-grid{grid-template-columns:1fr}
+}
+@media print{
+  .nav-bar,.back-top,.hero-actions,.filter-bar,.lightbox{display:none!important}
+  .view{display:block!important;page-break-after:always}
+  body{background:#fff;color:#000}
+  .card,.tcard,.shop-card,.dish-card,.rb-card,.ticket{box-shadow:none;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== 顶部商业杂志封面 Hero ==================== -->
+<header class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-editorial">
+        <div>
+          <div class="eyebrow-row">
+            <span class="seal">彭城特辑</span>
+            <span class="issue-meta">2027 元旦典藏路书 · NO.01 · 2026.12.29 核验更新</span>
+          </div>
+          <h1 class="hero-title">一城青山半城湖<br><span class="accent">彭城寻汉与烟火食志</span></h1>
+          <p class="hero-subtitle">
+            专为 <strong>同行伙伴 W / L / T</strong> 三位成人定制的 3 天 2 夜零折返旅行手册。
+            交叉核验<strong>美团 · 大众点评 · 小红书</strong>真实网友口碑、徐州地铁官方站点与最新强冷空气气象预警，
+            内置 <strong>5 套主题攻略、全动线随路吃清单与 TOP 16 不可错失美味榜</strong>。
+          </p>
+          <div class="hero-kpi-grid">
+            <div class="kpi">
+              <div class="kpi-label">📅 行程日期 · 住宿大本营</div>
+              <div class="kpi-val tabular">2027.01.01 – 01.03（2 晚）</div>
+              <div class="kpi-sub">智享家酒店 · 庆云桥地铁站苏宁广场店</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label">❄️ 最新气象预警（12/29 更新）</div>
+              <div class="kpi-val danger tabular">最低 -8℃ · 强冷空气冰冻</div>
+              <div class="kpi-sub">1/1 阵风 6 级；1/3 晴天极适合拍宝莲寺</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label">🚄 去程 · 检票口 2</div>
+              <div class="kpi-val tabular">G1223 · 12:35 天津南 → 15:09 徐州东</div>
+              <div class="kpi-sub">05 车 12D / 13A / 17C · 订单号已脱敏</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label">🚄 返程 · 东广场 7A7B 检票</div>
+              <div class="kpi-val tabular">G1562 · 17:43 徐州东 → 20:25 天津西</div>
+              <div class="kpi-sub">11 车 05A / 05B / 05C 三人连座（注意换站）</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-jump="daily">开始看逐日行程 →</button>
+          <button class="btn btn-outline" data-jump="nearby">探索随路吃清单</button>
+          <button class="btn btn-outline" data-jump="strategies">切换 5 套攻略</button>
+        </div>
+      </div>
+
+      <div class="hero-cover-wrap" data-lightbox="./assets/hero_xuzhou.jpg" data-cap="云龙湖冬日黄昏与越冬红嘴鸥 · 彭城寻汉记封面画报">
+        <img src="./assets/hero_xuzhou.jpg" alt="徐州云龙湖冬日日落与红嘴鸥封面视觉图">
+        <div class="hero-cover-scrim"></div>
+        <span class="hero-cover-badge">彭城冬日限定 · 典藏画报</span>
+        <div class="hero-cover-caption">
+          <div class="loc">XUZHOU · YUNLONG LAKE · 34.2°N</div>
+          <div class="quote">两汉千年王陵气魄，半城烟火炭火人间</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== 吸顶毛玻璃导航 ==================== -->
+<nav class="nav-bar" aria-label="路书主导航">
+  <div class="container nav-inner">
+    <div class="nav-tabs" id="mainTabs">
+      <button class="nav-tab on" data-view="overview">总览 · 路线图</button>
+      <button class="nav-tab" data-view="strategies">多套攻略 (5)</button>
+      <button class="nav-tab" data-view="daily">逐日详单</button>
+      <button class="nav-tab" data-view="nearby">随路吃 · 顺路地图</button>
+      <button class="nav-tab" data-view="dishes">不可错失美味</button>
+      <button class="nav-tab" data-view="reviews">口碑红黑榜</button>
+      <button class="nav-tab" data-view="tickets">票务 · 预算 · 清单</button>
+    </div>
+    <div class="nav-tools">
+      <button class="icon-btn" id="themeToggle" title="切换宣纸亮色 / 暗夜阅读">◐ <span class="hide-sm">暗夜</span></button>
+      <button class="icon-btn" id="printBtn" title="打印或导出 PDF">⎙ <span class="hide-sm">打印PDF</span></button>
+    </div>
+  </div>
+</nav>
+
+<main class="container">
+
+  <!-- ==================== 1. 总览 · 路线图 ==================== -->
+  <section class="view on" id="view-overview">
+    <div class="alert-grid">
+      <div class="banner danger">
+        <h3>⏰ 2026-12-29 实时提醒：徐州博物馆门票「捡漏」指南</h3>
+        <strong>1 月 2 日首轮免费票已于 12 月 26 日 20:00 释放</strong>。若尚未约到，请立即在「徐州博物馆」官方微信公众号蹲守三个官方退票窗口持续下拉刷新：
+        <ul>
+          <li><strong>开馆前集中退票</strong>：08:50–09:20｜<strong>午间改期</strong>：12:00 左右｜<strong>傍晚追加</strong>：16:30 前后</li>
+          <li>可留意官方是否有<strong>收费临时特展票</strong>可凭票入馆；<strong>切勿轻信第三方“买讲解包进馆”套餐</strong>（官方多次声明未授权任何代理）</li>
+          <li>万一彻底约满：无缝改去<strong>云龙湖畔·徐州汉画像石艺术馆</strong> + 城东<strong>狮子山楚王陵</strong> + 城北<strong>龟山汉墓</strong>。</li>
+        </ul>
+      </div>
+      <div class="banner warn">
+        <h3>⚠️ 出发前必看的 3 条硬核避坑（已核验）</h3>
+        <ul>
+          <li><strong>往返不同站 + 东广场进站</strong>：去程发车<strong>天津南</strong>，返程到达<strong>天津西</strong>；1/3 徐州东站务必从<strong>东广场</strong>进站（7A7B 检票口）。</li>
+          <li><strong>《彭城风华》冬季休演</strong>：每年 11 月下旬起进入休演期，切勿订错跑空。</li>
+          <li><strong>拒绝网传假地铁站名</strong>：徐州地铁<strong>没有</strong>「龟山站 / 狮子山站 / 宝莲寺站」——请看下方已核验真实接驳对照表！</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">元旦三日气象与穿衣预警</h2>
+        <div class="sec-desc">据中国天气网及 2026-12-29 最新冷空气预警整理，出发前一晚（12/31）建议再复核一次实时天气</div>
+      </div>
+    </div>
+    <div class="wx-grid">
+      <div class="wx-card">
+        <div class="wx-top"><span class="wx-day">1/1 周五 · 元旦</span><span class="wx-cond cold">强冷空气 · 严重冰冻</span></div>
+        <div class="wx-temp tabular">-8°C – 0°C</div>
+        <div class="wx-bar"><span style="left:10%;width:40%"></span></div>
+        <div class="wx-bar-scale tabular"><span>-10℃</span><span>0℃</span><span>+10℃</span></div>
+        <div class="wx-note">阴转多云/晴，阵风可达 <strong>6 级</strong>。日落约 17:11。今晚回龙窝户外拍照控制在 1 小时内，冷了立刻钻进暖气店。</div>
+      </div>
+      <div class="wx-card">
+        <div class="wx-top"><span class="wx-day">1/2 周六 · 核心大日</span><span class="wx-cond">晴转多云 · 晨有冰冻</span></div>
+        <div class="wx-temp tabular">-4°C – 5°C</div>
+        <div class="wx-bar"><span style="left:30%;width:45%"></span></div>
+        <div class="wx-bar-scale tabular"><span>-10℃</span><span>0℃</span><span>+10℃</span></div>
+        <div class="wx-note">白天气温略升，日落约 17:12。云龙湖湖风较硬，<strong>17:25 蓝调结束立刻打车走</strong>，直奔羊汤馆暖胃！</div>
+      </div>
+      <div class="wx-card">
+        <div class="wx-top"><span class="wx-day">1/3 周日 · 返程日</span><span class="wx-cond sun">阴转晴 · 适合出片</span></div>
+        <div class="wx-temp tabular">-3°C – 7°C</div>
+        <div class="wx-bar"><span style="left:35%;width:50%"></span></div>
+        <div class="wx-bar-scale tabular"><span>-10℃</span><span>0℃</span><span>+10℃</span></div>
+        <div class="wx-note">三日中最暖晴朗的一天！<strong>下午 14:10 的阳光斜射宝莲寺红墙飞檐极出片</strong>，早晚留意路面防滑。</div>
+      </div>
+    </div>
+
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">彭城零折返 · 交互式手绘路线图</h2>
+        <div class="sec-desc">点击顶部筛选高亮某一天路线，点击地图任意站点查看交通接驳、避坑要点与顺路吃推荐</div>
+      </div>
+    </div>
+    <div class="map-toolbar" id="mapFilters">
+      <button class="map-chip on" data-day="all"><i style="background:#1e1916"></i>全部线路</button>
+      <button class="map-chip" data-day="1"><i style="background:#9e2b25"></i>1/1 抵达</button>
+      <button class="map-chip" data-day="2"><i style="background:#28505c"></i>1/2 核心</button>
+      <button class="map-chip" data-day="3"><i style="background:#b8842c"></i>1/3 东线返程</button>
+      <button class="map-chip" data-day="alt"><i style="background:#6f5f54"></i>备选龟山</button>
+    </div>
+    <div class="map-shell">
+      <div>
+        <div class="map-stage">
+          <img class="map-stage-bg" src="./assets/map_bg.jpg" alt="徐州新中式水彩山水路线底图">
+          <div class="map-stage-overlay"></div>
+          <svg class="map-svg" id="routeSvg" viewBox="0 0 800 450" role="img" aria-label="徐州三日旅游零折返拓扑示意图"></svg>
+        </div>
+        <div style="font-size:11.5px;color:var(--sub);margin-top:6px;padding-left:4px">示意图展示相对方位与零折返动线（非等比测绘）· 点击地图任意圆点查看详情与高德导航</div>
+      </div>
+      <div class="map-panel" id="mapPanel"></div>
+    </div>
+
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">三日主推行程速览</h2>
+        <div class="sec-desc">点击卡片直接进入当日图文详单（含高清配图、美团小红书正反评与高德一键导航）</div>
+      </div>
+    </div>
+    <div class="overview-days">
+      <div class="oday" data-goto-day="1">
+        <div class="oday-img">
+          <img src="./assets/day1_huilongwo.jpg" alt="回龙窝青砖古巷灯笼夜景">
+          <span class="oday-daybadge">DAY 1 · 1/1 周五</span>
+        </div>
+        <div class="oday-body">
+          <h3>抵达彭城 · 古巷暖灯 · 地锅热宴</h3>
+          <p>15:09 徐州东 → 庆云桥酒店入住 → 回龙窝蓝调亮灯 → 徐州地锅鸡（小两口 / 忠立百味） → 富国街可选夜逛</p>
+        </div>
+      </div>
+      <div class="oday" data-goto-day="2">
+        <div class="oday-img">
+          <img src="./assets/day2_yunlong_view.jpg" alt="云龙山观景台俯瞰云龙湖日落">
+          <span class="oday-daybadge">DAY 2 · 1/2 周六</span>
+        </div>
+        <div class="oday-body">
+          <h3>大汉气象 · 湖山落日 · 羊汤炭火</h3>
+          <p>马市街饣它汤 → 徐州博物馆（+土山汉墓/乾隆行宫） → 把子肉 → 戏马台户部山 → 云龙山北门登顶 → 云龙湖红嘴鸥 → 羊汤 + 烧烤</p>
+        </div>
+      </div>
+      <div class="oday" data-goto-day="3">
+        <div class="oday-img">
+          <img src="./assets/day3_baolian.jpg" alt="徐州宝莲寺盛唐红墙晴日建筑">
+          <span class="oday-daybadge">DAY 3 · 1/3 周日</span>
+        </div>
+        <div class="oday-body">
+          <h3>伴手礼 · 城东王陵 · 宝莲晴光</h3>
+          <p>永康糕点 &amp; 小孩酥 → 狮子山楚王陵 + 汉兵马俑 → 东区米线/炒鸡 → 宝莲寺红墙出片 → 16:40 前徐州东站东广场返程</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">🚇 真实地铁站名勘误与交通速查（告别网传错误攻略）</div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr><th>景点 / 地标</th><th>网上常见错误写法</th><th>已核验真实地铁站 &amp; 接驳方案</th><th>3 人最优推荐</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>徐州汉文化景区</strong></td><td>❌「狮子山站」</td><td>1 号线「庆丰路站」或「乔家湖站」（出站 1.5–2km 需转车）</td><td>直接网约车直达<strong>南门</strong>（省时省力）</td></tr>
+            <tr><td><strong>宝莲寺</strong></td><td>❌「宝莲寺站」</td><td>3 号线二期北延「<strong>蟠桃站 3 号口</strong>」向南步行约 10 分钟</td><td>从汉文化景区顺路打车 15 分钟</td></tr>
+            <tr><td><strong>龟山汉墓</strong></td><td>❌「龟山站」</td><td>2 号线「<strong>九里山站</strong>」下车打车 10 分钟（或 37 路公交直达）</td><td>3 人直接市区打车约 15–20 分钟</td></tr>
+            <tr><td><strong>徐州博物馆 / 云龙山</strong></td><td>误写索道在博物馆门口</td><td>2 号线「<strong>师大云龙校区站</strong>」向西 10 分钟；索道西站在湖东路</td><td>直接从博物馆正对面<strong>云龙山北门</strong>登顶</td></tr>
+            <tr><td><strong>回龙窝 / 户部山 / 戏马台</strong></td><td>—</td><td>2 号线「<strong>户部山站 4 号口</strong>」出站紧邻回龙窝</td><td>庆云桥酒店出发地铁 2 站或起步价打车</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. 多套攻略 (5 套) ==================== -->
+  <section class="view" id="view-strategies">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">5 套徐州三日主题攻略自由切换</h2>
+        <div class="sec-desc">全部基于本次真实往返车次（1/1 15:09 抵 / 1/3 17:43 返）与庆云桥住宿编排，点击切换不同风格玩法</div>
+      </div>
+    </div>
+    <div class="filter-bar">
+      <div class="pills" id="strategyPills"></div>
+    </div>
+    <div id="strategyContent"></div>
+  </section>
+
+  <!-- ==================== 3. 逐日详单 ==================== -->
+  <section class="view" id="view-daily">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">主推版 · 逐日图文实操详单</h2>
+        <div class="sec-desc">每站均含真实开放时间、交通接驳、美团/小红书网友正反评价、顺路吃推荐与高德一键导航</div>
+      </div>
+    </div>
+    <div class="filter-bar">
+      <div class="pills" id="dayPills">
+        <button class="pill on" data-daytab="1">1/1 周五 · 抵达古巷</button>
+        <button class="pill" data-daytab="2">1/2 周六 · 核心寻汉</button>
+        <button class="pill" data-daytab="3">1/3 周日 · 东线返程</button>
+        <button class="pill" data-daytab="alt">硬核备选 · 加龟山汉墓</button>
+      </div>
+    </div>
+    <div class="timeline" id="dailyTimeline"></div>
+  </section>
+
+  <!-- ==================== 4. 随路吃 · 顺路地图 ==================== -->
+  <section class="view" id="view-nearby">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">随路吃（随鲁吃）· 全动线顺路觅食清单</h2>
+        <div class="sec-desc">按您住处与景点动线划分为 6 大片区，零折返就近开吃，同步融入苏鲁交界豪迈风味老店</div>
+      </div>
+    </div>
+    <div class="banner teal" style="margin-bottom:16px">
+      <h3>💡 贴心说明</h3>
+      「随鲁吃」按语境为您编排为<strong>「顺路吃（随路吃）」</strong>——无论您在庆云桥酒店、回龙窝、徐博、云龙湖还是城东宝莲寺/汉文化景区，打开对应片区就能直接找到步行或起步价可达的口碑好店，并附<strong>美团/大众点评/小红书真实优缺点与排队提示</strong>。
+    </div>
+    <div class="filter-bar">
+      <div class="pills" id="zonePills"></div>
+      <input type="search" class="search-input" id="shopSearch" placeholder="搜索店名 / 菜品（如 羊汤、蒜爆鱼、米线）">
+    </div>
+    <div class="shop-grid" id="shopGrid"></div>
+
+    <div class="card" style="margin-top:18px">
+      <div class="card-title">🍢 两大必逛碳水小吃街 PK：富国街 vs 丰储街</div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr><th>对比维度</th><th>富国街（彭城广场 · 苏宁旁）</th><th>丰储街（距徐博 / 师大云龙校区近）</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>定位与氛围</strong></td><td>约 600m，年轻潮流 + 网红小吃 + 市井夜市，离酒店最近</td><td>老徐州烟火老街，几十家几十年老字号与苍蝇馆子聚集</td></tr>
+            <tr><td><strong>网友高赞必吃</strong></td><td>酸辣蛙鱼、三合一凉皮、铁板肉、卷饼、肉酱米线、鸡汤臭豆腐、卤大肠头、枣糕</td><td><strong>现炸牛排</strong>、<strong>酱香猪蹄</strong>、潘记红烧肉、烤烙馍卷馓子、老牌烧烤</td></tr>
+            <tr><td><strong>真实槽点避雷</strong></td><td>节假日人挤人排队久，部分摊位网红溢价、卫生参差</td><td>老街偏旧嘈杂、油烟较重，高峰期多需站着边走边吃</td></tr>
+            <tr><td><strong>推荐去法</strong></td><td>1/1 晚饭后或逛苏宁广场时顺路扫街</td><td>1/2 逛完徐博中午不想吃油腻把子肉时来拼小吃</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. 不可错失美味 ==================== -->
+  <section class="view" id="view-dishes">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">彭城不可错失的美味典藏榜 · TOP 16</h2>
+        <div class="sec-desc">精选镇城五大顶流 + 小红书/美团吹爆的宝藏小吃 + 非遗古典大菜 + 本地老字号伴手礼（点击上方照片可放大欣赏）</div>
+      </div>
+    </div>
+    <div class="food-gallery" id="foodGallery"></div>
+    <div class="filter-bar">
+      <div class="pills" id="dishPills"></div>
+    </div>
+    <div class="dish-grid" id="dishGrid"></div>
+  </section>
+
+  <!-- ==================== 6. 口碑红黑榜 ==================== -->
+  <section class="view" id="view-reviews">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">美团 · 大众点评 · 小红书口碑红黑榜</h2>
+        <div class="sec-desc">不吹不黑，汇总各大平台游客与徐州本地人真实高频赞点、槽点与避雷解药</div>
+      </div>
+    </div>
+
+    <h3 class="card-title" style="margin:6px 2px 12px">🏛️ 核心景点口碑红黑榜</h3>
+    <div class="rb-grid" id="spotReviewGrid"></div>
+
+    <h3 class="card-title" style="margin:18px 2px 12px">🔥 12 家高热度老店真实评价透析</h3>
+    <div class="rb-grid" id="foodReviewGrid"></div>
+
+    <div class="banner gold">
+      <h3>🛡️ 网友血泪总结 · 徐州防坑 6 条铁律</h3>
+      <ul>
+        <li><strong>避开「全品类」游客大店</strong>：门口同时挂满「正宗地锅鸡 / 把子肉 / 羊肉汤 / 徐州烧烤」四块大招牌的店，多半为游客预制菜馆，味道平庸。</li>
+        <li><strong>菜量惊人 + 偏咸辣油润</strong>：徐州菜分量极大，3 人点菜<strong>宁少勿多</strong>；清淡口提前叮嘱「微辣、少盐、少放肉酱」。</li>
+        <li><strong>外地人警惕“双刃剑美食”</strong>：黑胡椒<strong>辣汤</strong>、浓稠<strong>饣它汤</strong>、重油<strong>把子肉</strong>两极分化极明显，强烈建议首次<strong>几个人分食小份</strong>。</li>
+        <li><strong>热门馆子错峰拿号</strong>：老家地锅、方方烧烤、三中高皇晚高峰常排大队/拼桌，善用线上取号或直接进老小区/菜市场周边小店。</li>
+        <li><strong>糕点伴手礼别盲目囤货</strong>：永康糕点现买现吃最惊艳，放超过 3–5 天会回潮变干且甜腻感更明显；景区门口烙馍溢价高易硬。</li>
+        <li><strong>徐博门票别找第三方代抢</strong>：认准官方公众号退票捡漏或现场正规特展窗口，避免“买讲解包进馆”进不去门维权难。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ==================== 7. 票务 · 预算 · 清单 ==================== -->
+  <section class="view" id="view-tickets">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">已核验票务 · 动态预算 · 行前清单</h2>
+        <div class="sec-desc">高铁车次、座位、检票口及酒店均核自您的订单截图；清单勾选进度自动保存在本机浏览器</div>
+      </div>
+    </div>
+
+    <div class="ticket-grid">
+      <div class="ticket">
+        <div class="ticket-head"><span>去程高铁票 · 2027.01.01（周五）</span><span>订单号已脱敏</span></div>
+        <div class="ticket-body">
+          <div class="ticket-route">
+            <div class="t-station"><div class="t-time tabular">12:35</div><div class="t-city">天津南站</div></div>
+            <div class="t-mid"><b>G1223</b><div class="t-line"></div>历时 2h34m · 检票口 2</div>
+            <div class="t-station right"><div class="t-time tabular">15:09</div><div class="t-city">徐州东站</div></div>
+          </div>
+          <table class="ticket-seats tabular">
+            <tr><td>T（同行伙伴）（成人票）</td><td>二等座 05 车 17C（过道）</td><td>¥293（7.9折）</td></tr>
+            <tr><td>L（同行伙伴）（成人票）</td><td>二等座 05 车 13A（靠窗）</td><td>¥293（7.9折）</td></tr>
+            <tr><td>W（同行伙伴）（成人票）</td><td>二等座 05 车 12D（过道）</td><td>¥293（7.9折）</td></tr>
+          </table>
+          <div class="ticket-foot">💡 建议 12:00 前抵天津南站安检；注意与返程车站不同！</div>
+        </div>
+      </div>
+
+      <div class="ticket">
+        <div class="ticket-head ret"><span>返程高铁票 · 2027.01.03（周日）</span><span>三人连座</span></div>
+        <div class="ticket-body">
+          <div class="ticket-route">
+            <div class="t-station"><div class="t-time tabular">17:43</div><div class="t-city">徐州东站</div></div>
+            <div class="t-mid"><b>G1562</b><div class="t-line"></div>历时 2h42m · 东广场 7A7B</div>
+            <div class="t-station right"><div class="t-time tabular">20:25</div><div class="t-city">天津西站</div></div>
+          </div>
+          <table class="ticket-seats tabular">
+            <tr><td>W（同行伙伴）（成人票）</td><td>二等座 11 车 05A（靠窗）</td><td>¥321（8.4折）</td></tr>
+            <tr><td>L（同行伙伴）（成人票）</td><td>二等座 11 车 05B（中间）</td><td>¥321（8.4折）</td></tr>
+            <tr><td>T（同行伙伴）（成人票）</td><td>二等座 11 车 05C（过道）</td><td>¥321（8.4折）</td></tr>
+          </table>
+          <div class="ticket-foot">⚠️ 返程务必从徐州东站「东广场」进站（7A7B），抵达「天津西站」！</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">🏨 住宿大本营（连住 2 晚：1/1、1/2）</div>
+      <p style="font-size:15px;font-weight:700;margin-bottom:4px">智享家智慧酒店（徐州庆云桥地铁站苏宁广场店）［舒适型］</p>
+      <p style="font-size:13.2px;color:var(--sub);line-height:1.68">
+        地处鼓楼区地铁 2 号线庆云桥站附近，距彭城广场 / 苏宁广场仅 1 站地铁（步行约 10–15 分钟），往南 2 站直达户部山 / 回龙窝，3 站直达徐州博物馆 / 云龙山。
+        <strong>行前建议致电前台确认</strong>：① 3 人入住床型与加被安排；② 1/3 退房后是否支持免费行李寄存。
+      </p>
+      <div class="links">
+        <a class="go" data-nav="智享家智慧酒店 庆云桥地铁站苏宁广场店">高德导航到酒店</a>
+        <a class="go soft" data-nav="庆云桥地铁站">导航庆云桥地铁站</a>
+      </div>
+    </div>
+
+    <div class="sec-head" style="margin-top:20px">
+      <div>
+        <h2 class="sec-title">3 人动态交互预算计算器</h2>
+        <div class="sec-desc">勾选/取消可选消费项，右侧实时重算总开销与人均（不含酒店房费）</div>
+      </div>
+    </div>
+    <div class="budget-shell">
+      <div class="card" style="margin-bottom:0" id="budgetList"></div>
+      <div class="budget-summary">
+        <div>
+          <small>当前组合预估（3 人合计 · 含已购高铁）</small>
+          <div class="bs-big tabular" id="budgetTotal">¥0</div>
+          <small id="budgetBreakdown">正在计算…</small>
+        </div>
+        <div class="bs-per tabular" id="budgetPer">人均约 ¥0 / 人</div>
+      </div>
+    </div>
+
+    <div class="card" id="checklistCard">
+      <div class="card-title" style="justify-content:space-between">
+        <span>✅ 行前准备 Checklist</span>
+        <span class="tag gold tabular" id="progressText">已完成 0 / 10</span>
+      </div>
+      <div class="progress-bar"><i id="progressBar" style="width:0%"></i></div>
+      <div id="checklistItems"></div>
+    </div>
+
+    <div class="banner teal">
+      <h3>ℹ️ 信息来源与实操免责说明</h3>
+      高铁车次、座位、检票口、订单号与酒店信息均严格核验自您的订单截图；天气预报更新于 2026-12-29（综合中国天气网/气象预警资料）；
+      景点开放规则、门票、真实地铁站名及美团/大众点评/小红书网友评价要点均于 2026-12-26 至 12-29 交叉核验整理。
+      元旦假期老店营业时间及等位状况波动较大，出发前建议在高德地图 / 大众点评复核实时状态。所有封面与景点/美食视觉设计图均为本册定制原创插画与摄影风视觉稿。
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <strong>彭城 · 寻汉记 ｜ 2027 元旦徐州三日典藏路书</strong><br>
+    定制对象：同行伙伴 W / L / T · 配套离线攻略集：<code>01_徐州三日主路书_元旦实操版.md</code> / <code>02_多主题路线攻略集.md</code> / <code>03_徐州顺路吃地图与不可错失美味榜.md</code>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" title="回到顶部">↑</button>
+
+<!-- 图片大图灯箱 -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="图片放大预览">
+  <img id="lightboxImg" src="" alt="放大设计图">
+  <div class="lightbox-cap" id="lightboxCap"></div>
+</div>
+
+<script>
+// ==================== 1. 结构化核验数据 ====================
+
+// 交互式路线图站点数据（坐标精准对位 map_bg.jpg 水彩画幅 viewBox 800x450）
+const MAP_NODES = [
+  {
+    id: 'guishan', x: 224, y: 108, lx: 0, ly: 25, day: 'alt', color: '#6f5f54', label: '龟山汉墓',
+    tag: '城北 · 硬核备选', time: '08:30–10:30（备选）',
+    metro: '2 号线「九里山站」下车打车 10 分钟；或市区 37 路公交直达。',
+    desc: '西汉楚王刘注夫妻合葬墓，两条 83 米平行墓道误差仅 5 毫米。三分看七分听，不请讲解容易变“看石头”。',
+    food: '周边多为家常小馆充能；建议逛完 10 分钟回庆云桥/户部山吃正宗老店。',
+    nav: '龟山汉墓'
+  },
+  {
+    id: 'hotel', x: 420, y: 162, lx: 0, ly: -20, day: '1', color: '#9e2b25', label: '庆云桥酒店',
+    tag: '住宿大本营', time: '1/1 15:45 入住 · 2 晚',
+    metro: '2 号线「庆云桥站」旁，距彭城广场/苏宁广场 1 站、户部山 2 站、徐博 3 站。',
+    desc: '智享家智慧酒店（苏宁广场店）。辐射富国街、三中高皇羊肉馆、永康糕点都极顺路。',
+    food: '步行/起步价可达：三中高皇羊肉馆、方方烧烤、玉梅周记把子肉、富国街、永康糕点。',
+    nav: '智享家智慧酒店 庆云桥地铁站苏宁广场店'
+  },
+  {
+    id: 'fuguo', x: 344, y: 204, lx: -48, ly: 0, day: '1', color: '#9e2b25', label: '富国街',
+    tag: '碳水夜市', time: '1/1 晚可选顺逛',
+    metro: '紧邻彭城广场 / 苏宁广场，从酒店步行约 10–15 分钟。',
+    desc: '不到 600 米的年轻市井碳水街，晚上烟火气十足。',
+    food: '必吃：酸辣蛙鱼、三合一凉皮、铁板肉、卤大肠头、卷饼、枣糕。',
+    nav: '富国街 徐州'
+  },
+  {
+    id: 'huilongwo', x: 454, y: 236, lx: 18, ly: -19, day: '1', color: '#9e2b25', label: '回龙窝·户部山',
+    tag: 'DAY 1/2 核心老城', time: '1/1 16:20 夜景 · 1/2 13:15 戏马台',
+    metro: '2 号线「户部山站 4 号口」出站即达回龙窝。',
+    desc: '明清灰砖院落与红灯笼古巷，17:11 蓝调时刻最出片；戏马台在户部山之巅，下午斜阳打红墙极飒。',
+    food: '顺路吃：老徐州蒜爆鱼、小两口地锅鸡、大张烙馍村、绿地三只羊、圣百年把子肉、马市街饣它汤。',
+    nav: '回龙窝历史文化街区'
+  },
+  {
+    id: 'museum', x: 378, y: 286, lx: 18, ly: 25, day: '2', color: '#28505c', label: '徐州博物馆',
+    tag: 'DAY 2 王牌', time: '1/2 09:00–11:45',
+    metro: '2 号线「师大云龙校区站」向西步行 10–15 分钟。',
+    desc: '院区四件套别漏看：主馆（金缕玉衣）+ 土山汉墓 + 乾隆行宫 + 采石场遗址。全室内恒温，冬季最舒适！',
+    food: '距马市街饣它汤 700m，距丰储街极近（现炸牛排、酱香猪蹄、肉酱米线）。',
+    nav: '徐州博物馆'
+  },
+  {
+    id: 'yunlongshan', x: 222, y: 252, lx: -4, ly: -20, day: '2', color: '#28505c', label: '云龙山北门',
+    tag: 'DAY 2 登顶', time: '1/2 14:45–16:15',
+    metro: '就在徐州博物馆正对面，从北门平缓步行 25 分钟登顶。',
+    desc: '勘误：索道西站在云龙湖东岸，不在博物馆门口！北门经放鹤亭上观景台再西下到湖边，零折返。',
+    food: '下山直达云龙湖畔七百岁羊肉馆（湖滨店），风大冻透正好喝滚烫羊汤。',
+    nav: '云龙山北门'
+  },
+  {
+    id: 'yunlonglake', x: 162, y: 344, lx: 0, ly: 26, day: '2', color: '#28505c', label: '云龙湖·音乐桥',
+    tag: 'DAY 2 日落', time: '1/2 16:15–17:25',
+    metro: '从云龙山观景台往西步行下山约 15–20 分钟达湖东路/音乐桥。',
+    desc: '5A 免费！冬季音乐桥可近看越冬红嘴鸥，17:12 橘子海日落绝美；17:25 后风寒刺骨立刻打车走。',
+    food: '湖滨七百岁羊肉馆（舒适不排队）或打车回酒店顺路冲三中高皇羊肉馆！',
+    nav: '云龙湖 音乐桥'
+  },
+  {
+    id: 'hanwenhua', x: 590, y: 274, lx: -8, ly: 26, day: '3', color: '#b8842c', label: '汉文化景区',
+    tag: 'DAY 3 城东王牌', time: '1/3 09:15–12:15',
+    metro: '无「狮子山站」！1 号线「庆丰路/乔家湖站」需转车，3 人建议直接打车到南门。',
+    desc: '含狮子山楚王陵、汉兵马俑、水下兵马俑。务必请讲解（拼团 ¥30–50/人）；退房可提前致电确认南门寄存行李。',
+    food: '中午顺路去云龙万达周边：王家味炒鸡、阿宇/联合米线、曹记烧烤。',
+    nav: '徐州汉文化景区 南门'
+  },
+  {
+    id: 'baolian', x: 706, y: 194, lx: -16, ly: -20, day: '3', color: '#b8842c', label: '宝莲寺',
+    tag: 'DAY 3 晴日出片', time: '1/3 14:05–15:40',
+    metro: '无「宝莲寺站」！3 号线二期「蟠桃站 3 号口」步行约 10 分钟。',
+    desc: '免费盛唐红墙金顶古寺！1/3 晴天下午 45° 阳光打通天阁九重檐廊道极出片，距徐州东站仅 15–20 分钟车程。',
+    food: '寺内可吃一碗清淡热素面，正好解前两天重油重辣！',
+    nav: '徐州宝莲寺'
+  },
+  {
+    id: 'eaststation', x: 726, y: 318, lx: -14, ly: 26, day: '3', color: '#b8842c', label: '徐州东站',
+    tag: '进出城枢纽', time: '1/1 15:09 抵 · 1/3 16:40 前到',
+    metro: '地铁 1 号线直达彭城广场；返程务必从「东广场」进站（7A7B 检票口）。',
+    desc: '站内无现做老字号特产铺，务必在 1/3 上午于市区永康糕点 & 苏宁广场买齐！',
+    food: '东站内以连锁快餐为主，正餐务必在云龙万达或市区解决后再来。',
+    nav: '徐州东站 东广场'
+  }
+];
+
+const MAP_EDGES = [
+  { day: '1', color: '#9e2b25', pts: [[726,318],[590,274],[420,162],[454,236],[344,204],[420,162]], dash: '' },
+  { day: '2', color: '#28505c', pts: [[420,162],[454,236],[378,286],[222,252],[162,344],[420,162]], dash: '' },
+  { day: '3', color: '#b8842c', pts: [[420,162],[590,274],[706,194],[726,318]], dash: '' },
+  { day: 'alt', color: '#6f5f54', pts: [[420,162],[224,108],[590,274]], dash: '7 5' }
+];
+
+// 5 套多主题攻略
+const STRATEGIES = [
+  {
+    id: 'balanced',
+    name: '元旦主推 · 零折返版',
+    badge: '最推荐',
+    img: './assets/day2_yunlong_view.jpg',
+    tagline: '紧扣庆云桥酒店区位与东线返程，省掉约 1 小时跨城折返打车。',
+    who: '首次来徐州、兼顾文化深度 + 湖山日落 + 硬核美食的 3 人小队。',
+    cost: '需提前蹲徐博退票捡漏；放弃城北龟山汉墓（已另附硬核备选）。',
+    meters: { 强度: 60, 抗冻: 72, 吃货: 88, 出片: 90 },
+    days: [
+      { label: '1/1 周五', sub: '抵达 · 古巷灯火', items: [
+        ['15:09', 'G1223 抵徐州东，打车赴庆云桥酒店入住添衣'],
+        ['16:20', '回龙窝历史街区拍蓝调灯笼（控时 1 小时防冻）'],
+        ['18:00', '地锅鸡（小两口 / 忠立百味 / 老家地锅提前拿号）'],
+        ['19:45', '可选顺逛富国街夜市或苏宁广场提前看特产']
+      ]},
+      { label: '1/2 周六', sub: '寻汉 · 山湖炭火', items: [
+        ['07:50', '马市街饣它汤（配八股油条 / 煎包）'],
+        ['09:00', '徐州博物馆 + 土山汉墓 + 乾隆行宫（拼团讲解）'],
+        ['11:55', '把子肉午饭（圣百年/周记）或丰储街扫街'],
+        ['13:15', '戏马台 + 户部山古民居斜阳红墙'],
+        ['14:45', '云龙山北门登顶观景台 → 音乐桥看日落红嘴鸥'],
+        ['17:45', '羊肉汤（七百岁 / 三中高皇）+ 20:30 炭火烧烤']
+      ]},
+      { label: '1/3 周日', sub: '东线 · 晴日返程', items: [
+        ['08:00', '早饭退房 + 永康糕点 & 苏宁广场买齐小孩酥'],
+        ['09:15', '城东汉文化景区（狮子山楚王陵 + 汉兵马俑）'],
+        ['12:30', '云龙万达周边吃午饭（米线 / 炒鸡）'],
+        ['14:05', '宝莲寺红墙晴天大片 + 清淡素面解腻'],
+        ['16:40前', '抵徐州东站东广场 7A7B，17:43 乘 G1562 返津']
+      ]}
+    ]
+  },
+  {
+    id: 'specialops',
+    name: '特种兵 · 全打卡暴走版',
+    badge: '日均2.2万步',
+    img: './assets/day3_chuwang_tomb.jpg',
+    tagline: '两天半硬核刷完「徐博 + 狮子山 + 龟山汉墓 + 宝莲寺 + 云龙山湖 + 两条夜市」。',
+    who: '精力爆棚、汉文化考古狂热党、恨不得把每一分钟都榨干。',
+    cost: '需早起、午饭快餐化、体力消耗极大且天气寒冷需全程全副武装。',
+    meters: { 强度: 98, 抗冻: 42, 吃货: 75, 出片: 82 },
+    days: [
+      { label: '1/1 周五', sub: '晚场加量双打卡', items: [
+        ['15:09', '抵徐州东，25 分钟闪电放行李'],
+        ['16:15', '回龙窝卡点抓 17:11 蓝调红灯笼'],
+        ['17:30', '富国街站着扫街（蛙鱼/凉皮/卷饼/炸串）'],
+        ['19:00', '方方烧烤或丰储街老牌烧烤 + 手擀面收尾']
+      ]},
+      { label: '1/2 周六', sub: '极限三连暴走', items: [
+        ['07:00', '马市街饣它汤抢第一批开锅'],
+        ['08:00', '城北龟山汉墓（08:30 开园第一批进，跟讲解）'],
+        ['11:15', '直奔徐州博物馆 + 土山汉墓 + 乾隆行宫'],
+        ['14:05', '把子肉闪电补能 → 快刷戏马台 + 户部山'],
+        ['15:50', '云龙山北门登顶 → 音乐桥日落'],
+        ['17:45', '老家/忠立百味地锅鸡 → 19:30 二刷丰储街炸牛排']
+      ]},
+      { label: '1/3 周日', sub: '城东双王牌收官', items: [
+        ['07:30', '两来风辣汤 + 煎包；退房顺买永康糕点'],
+        ['08:45', '徐州汉文化景区全园区深度刷 3h（行李存南门）'],
+        ['12:15', '阿宇/联合米线或王家味炒鸡快餐'],
+        ['13:30', '宝莲寺红墙通天阁打卡 + 15:30 奔东广场返程']
+      ]}
+    ]
+  },
+  {
+    id: 'foodie',
+    name: '老饕吃货 · 十顿不重样',
+    badge: '碳水狂欢',
+    img: './assets/food_diguoji.jpg',
+    tagline: '以胃为导航！从清晨饣它汤一路吃到深夜炭火白串与 24h 把子肉，仅精选 2–3 个核心景点消食。',
+    who: '来徐州首要目标就是“吃垮彭城”的碳水与肉食爱好者。',
+    cost: '需做好部分老店排队心理准备，强烈建议三人分食多尝品类防齁撑！',
+    meters: { 强度: 38, 抗冻: 78, 吃货: 100, 出片: 68 },
+    days: [
+      { label: '1/1 周五', sub: '蒜爆鱼与炭火开局', items: [
+        ['16:00', '苏宁/富国街开胃：三合一凉皮 + 酸辣蛙鱼'],
+        ['17:30', '老徐州蒜爆鱼（回龙窝店）配小两口地锅贴饼双拼'],
+        ['20:30', '木生火烧烤（民富园）非遗白串 + 油包肝 + 甜醋']
+      ]},
+      { label: '1/2 周六', sub: '早市到深夜五顿战', items: [
+        ['08:00', '马市街饣它汤 + 两来风外带水煎包/锅贴拼早餐'],
+        ['09:30', '徐州博物馆 2h 边走边消食（室内暖和）'],
+        ['12:00', '丰储街扫街：炸牛排 + 酱香猪蹄 + 潘记红烧肉 + 烙馍卷馓子'],
+        ['15:00', '回龙窝独立咖啡歇脚 → 16:30 云龙湖看日落'],
+        ['17:15', '提前冲三中高皇羊肉馆（羊汤+炒绿豆芽+炒羊肚）'],
+        ['20:30', '玉梅周记把子肉 + 油烫鸭打包回酒店当宵夜']
+      ]},
+      { label: '1/3 周日', sub: '米线 · 非遗大菜 · 扫货', items: [
+        ['08:30', '阿宇/联合米线（肉酱 + 响铃卷 + 卤蛋）'],
+        ['09:30', '永康糕点刚出炉扫货 + 菜市场买现烙烙馍与馓子'],
+        ['11:00', '大张烙馍村（或提前 1 天订三滴宴尝霸王别姬/羊方藏鱼）'],
+        ['13:45', '宝莲寺逛逛 + 来碗清淡热素面清肠收尾']
+      ]}
+    ]
+  },
+  {
+    id: 'cozy',
+    name: '懒人抗冻 · -8℃ 暖游版',
+    badge: '舒适不早起',
+    img: './assets/food_tang.jpg',
+    tagline: '专克元旦强冷空气！所有户外暴露控在 30 分钟内，主打室内恒温场馆 + 暖汤 + 打车门到门。',
+    who: '怕冷星人、不想早起抢早市、讨厌站路边吹风排队的佛系同伴。',
+    cost: '放弃云龙山爬山与路边摊排长队，以舒适度和热腾腾体验为最高优先。',
+    meters: { 强度: 22, 抗冻: 98, 吃货: 84, 出片: 74 },
+    days: [
+      { label: '1/1 周五', sub: '全程暖气直达', items: [
+        ['15:09', '徐州东网约车门到门赴酒店喝热水回暖'],
+        ['17:00', '回龙窝灯笼入口拍 20 分钟 → 立刻进暖气咖啡馆'],
+        ['18:00', '商场/室内老徐州蒜爆鱼或地锅鸡（等位不吹风）'],
+        ['20:00', '早回酒店躺平养精蓄锐']
+      ]},
+      { label: '1/2 周六', sub: '自然醒 + 全室内核心', items: [
+        ['09:00', '自然醒，打车去两来风室内坐吃（或外卖饣它汤）'],
+        ['10:15', '徐州博物馆全室内恒温深度逛（免费存包+热水）'],
+        ['13:00', '七百岁羊肉馆（湖滨店，环境宽敞无需风口拼桌）'],
+        ['14:30', '徐州汉画像石艺术馆（室内避风）或湖畔咖啡窗景'],
+        ['16:35', '打车停音乐桥下车 20 分钟看日落立刻上车'],
+        ['18:00', '绿地三只羊（无烟室内炉子边烤边暖）']
+      ]},
+      { label: '1/3 周日', sub: '晴日午后暖阳收尾', items: [
+        ['09:30', '自然醒退房，苏宁广场地下超市一站购齐特产'],
+        ['10:30', '汉文化景区乘观光车直达室内重点（楚王陵+兵马俑）'],
+        ['12:45', '云龙万达广场内吃热乎午饭 + 喝热饮歇脚'],
+        ['14:15', '挑当天最暖 7℃ 晴日逛宝莲寺 1 小时 → 赴东站']
+      ]}
+    ]
+  },
+  {
+    id: 'photo',
+    name: '汉风旅拍 · 爆款机位版',
+    badge: '小红书出片',
+    img: './assets/day1_huilongwo.jpg',
+    tagline: '全行程按黄金光线窗口排程：上午 45° 侧光、下午红墙斜阳、17:12 橘子海、17:25 蓝调灯笼。',
+    who: '热爱摄影、计划穿汉服 / 新中式披风、追求小红书杂志感出片的朋友。',
+    cost: '需卡死光线时段且冬季风大务必固定发饰与给手机贴暖宝宝防关机。',
+    meters: { 强度: 62, 抗冻: 55, 吃货: 72, 出片: 100 },
+    extraTable: [
+      ['回龙窝', '明制马面裙 / 新中式毛呢披风', '17:15–18:00 蓝调灯笼长廊、木质花窗斑驳青砖侧影（仰拍避人流）'],
+      ['宝莲寺', '唐制齐胸 / 素雅禅意披肩', '1/3 晴天 14:15–15:30 通天阁九重檐廊 45° 窗格光影 + 红墙回眸'],
+      ['戏马台', '楚风曲裾 / 飒爽黑红披风', '15:00 后斜阳打在风云阁高台石阶、红墙长廊与巨鼎古碑'],
+      ['云龙山湖', '魏晋风 / 暖色羊绒大衣', '16:15 观景台天际线；16:50–17:15 湖畔长焦橘子海 + 红嘴鸥'],
+      ['徐州博物馆', '端庄深色新中式', '借深色展厅聚光灯拍文物特写与剪影（严禁闪光灯）+ 行宫门框构图']
+    ],
+    days: [
+      { label: '1/1 周五', sub: '蓝调灯笼夜拍', items: [
+        ['16:30', '回龙窝趁蓝调（17:11–17:45）拍灯笼长廊与花窗侧影'],
+        ['18:00', '回龙窝古风装修老徐州蒜爆鱼或地锅鸡边吃边暖机']
+      ]},
+      { label: '1/2 周六', sub: '光影文物 + 橘子海', items: [
+        ['09:00', '徐州博物馆 2F 暗光玉器展厅 + 乾隆行宫古典门框'],
+        ['14:40', '戏马台红墙长廊与风云阁石阶逆光斜射'],
+        ['16:10', '云龙山观景台全城俯拍 → 16:50 音乐桥拍红嘴鸥日落']
+      ]},
+      { label: '1/3 周日', sub: '盛唐晴日大片收官', items: [
+        ['09:30', '汉文化景区楚王陵石壁暖光剪影（暗调史诗感）'],
+        ['14:15', '1/3 晴天黄金窗：宝莲寺通天阁九重檐廊道 + 红墙大片']
+      ]}
+    ]
+  }
+];
+
+// 逐日详单数据
+const DAILY_DATA = {
+  '1': [
+    {
+      time: '12:35 → 15:09（历时 2h34m）', title: 'G1223 天津南 → 徐州东',
+      tags: [{t:'检票口 2',c:'em'},{t:'05 车 12D/13A/17C'},{t:'订单号已脱敏'}],
+      text: '建议 12:00 前抵达天津南站安检。车上可先垫少量零食，把肚子留给晚上的正宗徐州地锅鸡硬菜。',
+      nav: [{l:'导航天津南站',q:'天津南站'}]
+    },
+    {
+      time: '15:15 – 16:10', title: '入住智享家酒店 · 全副武装防寒',
+      tags: [{t:'庆云桥地铁站苏宁广场店',c:'teal'},{t:'连住 2 晚'}],
+      text: '1/1 最低气温 -8℃ 且阵风可达 6 级（严重冰冻），办好入住后立刻换上羽绒服、羊毛帽、围巾、触屏手套并贴好暖宝宝（手机背面也贴一片防掉电）。',
+      transit: '3 人直接打网约车最省力（30–35 分钟，¥35–45）；若遇元旦堵车备选地铁：1 号线「徐州东站」→「彭城广场站」换 2 号线 1 站至「庆云桥站」（约 40 分钟，¥5/人）。',
+      nav: [{l:'导航到酒店',q:'智享家智慧酒店 庆云桥地铁站苏宁广场店'},{l:'庆云桥地铁站',q:'庆云桥地铁站',soft:true}]
+    },
+    {
+      time: '16:20 – 17:45', title: '回龙窝历史文化街区（蓝调亮灯）',
+      photo: './assets/day1_huilongwo.jpg', photoCap: '回龙窝青砖古巷灯笼夜景设计图',
+      tags: [{t:'免费 · 免预约',c:'ok'},{t:'17:11 日落亮灯',c:'gold'},{t:'控时 1h 防冻'}],
+      text: '徐州老城保存最完好的明清院落群，青砖黛瓦与红灯笼交错。今日强冷空气风最大，建议抓住 17:10–17:40 蓝调亮灯最美时段，逛约 1 小时即转入室内吃饭。',
+      transit: '从酒店乘地铁 2 号线 2 站到「户部山站 4 号口」出即达，或 3 人打车约 8–10 分钟（起步价）。',
+      pro: '傍晚亮灯氛围感封神；青砖花窗极适合拍明制汉服与新中式侧影。',
+      con: '小红书普遍吐槽“空间比想象中小很多”，节假日人流大且商铺偏同质化，勿抱宏大古镇预期。',
+      nearby: '街区内有老徐州蒜爆鱼、暖气独立咖啡馆，紧邻户部山与彭城广场。',
+      nav: [{l:'导航回龙窝',q:'回龙窝历史文化街区'}]
+    },
+    {
+      time: '18:00 – 19:30', title: '晚饭：正宗徐州地锅鸡（建议 17:30 线上取号）',
+      photo: './assets/food_diguoji.jpg', photoCap: '徐州铸铁锅地锅鸡与锅边贴饼美食视觉',
+      tags: [{t:'镇城必吃',c:'em'},{t:'3 人点小/中份即可'}],
+      text: '铁锅现炒柴鸡，锅沿贴一圈手工薄饼（喝饼），上半截焦脆、下半截浸满浓汁！徐州菜分量极大且偏咸辣，3 人点小/中份一锅 + 加饼 + 1–2 个清爽素菜足够，提前嘱咐微辣少盐。',
+      pro: '小两口（文亭金座店）距回龙窝与酒店都近，烧饼夹虾球好评高；忠立·百味（夹河西街店）本地人认可度高且排队压力小；老家地锅（市民广场店）纪录片级顶流。',
+      con: '老家地锅节假日排队极夸张、环境偏嘈杂；务必避开“全鸡架缩水”的网红游客店。',
+      nearby: '若想多加一道徐州名菜，回龙窝内「老徐州蒜爆鱼」亦是绝佳选择！',
+      nav: [{l:'小两口地锅鸡',q:'小两口地锅鸡 文亭金座'},{l:'忠立·百味地锅鸡',q:'忠立百味地锅鸡 夹河西街'},{l:'老家地锅',q:'老家地锅 市民广场店',soft:true}]
+    },
+    {
+      time: '19:45 – 20:45（可选 · 顺路回酒店）', title: '富国街夜逛 / 苏宁广场采购',
+      tags: [{t:'离酒店极近',c:'teal'},{t:'量力抗冻'}],
+      text: '吃完回酒店顺路拐进富国街（约 600 米的年轻碳水小吃街）感受烟火气，或在苏宁广场地下超市提前看看金氏黑猫小孩酥。太冷就直接回酒店早休息，蓄力迎战明天核心大日！',
+      nav: [{l:'导航富国街',q:'富国街 徐州'},{l:'徐州苏宁广场',q:'徐州苏宁广场',soft:true}]
+    }
+  ],
+  '2': [
+    {
+      time: '07:50 – 08:35', title: '早饭：马市街饣它汤（或两来风辣汤）',
+      photo: './assets/food_tang.jpg', photoCap: '徐州饣它汤、八股油条与羊汤早餐视觉',
+      tags: [{t:'05:30–13:30',c:'gold'},{t:'距徐博仅 700m'}],
+      text: '饣它（shá）汤是徐州千年非遗早餐，鸡肉麦仁慢熬浓稠，配八股油条或牛肉煎包暖透全身。建议 07:50 前到店避开假期早高峰；备选两来风（文亭街店）喝黑胡椒辣汤配水煎包/锅贴。',
+      pro: '本地金字招牌、冬日极其暖胃，两来风的煎包和牛肉锅贴几乎零差评。',
+      con: '⚠️ 两极分化极明显！胡椒味极冲、质地黏稠，外地人常吐槽“糊嗓子/黑暗料理”。建议首次先点小碗分尝！',
+      transit: '酒店出发地铁 2 号线 2 站到户部山站或打车 8 分钟；吃完向西南步行 10 分钟即达徐州博物馆。',
+      nav: [{l:'马市街饣它汤',q:'马市街食它汤店 解放路店'},{l:'备选：两来风',q:'两来风 文亭街店',soft:true}]
+    },
+    {
+      time: '09:00 – 11:45', title: '徐州博物馆（含土山汉墓 & 乾隆行宫）',
+      photo: './assets/day2_museum_han.jpg', photoCap: '汉代玉龙与金缕玉衣美学概念视觉',
+      tags: [{t:'免费 · 实名预约',c:'em'},{t:'带身份证',c:'teal'},{t:'全室内恒温'}],
+      text: '院区四件套别漏看：主馆 + 北侧土山汉墓 + 东南侧乾隆行宫 + 西南侧采石场遗址。推荐动线：2F《天工汉玉》（金缕玉衣、镶玉漆棺、S 形玉龙）→《大汉气象》→ 3F《俑秀凝华》《金戈铁马》→ 1F《古彭千秋》。大厅可约官方拼团讲解约 ¥30/人。',
+      pro: '文物规格极高、全室内暖气十足，是 -4℃ 冬日上午最顶配的行程。',
+      con: '免费票极其难约！1/2 首轮票已于 12/26 放出，未约到请蹲 08:50–09:20 / 12:00 / 16:30 退票捡漏或查官方特展票。',
+      nav: [{l:'导航徐州博物馆',q:'徐州博物馆'}]
+    },
+    {
+      time: '11:55 – 13:10', title: '午饭：徐州把子肉（或丰储街扫街）',
+      photo: './assets/food_bazirou_snacks.jpg', photoCap: '徐州把子肉、蛙鱼与烙馍卷馓子视觉',
+      tags: [{t:'出餐快',c:'ok'},{t:'碳水炸弹'}],
+      text: '带皮五花肉老卤慢炖、浇肉汁拌饭，灵魂配菜必加虎皮青椒、兰花干、素鸡与海带结。若不想吃太油腻，也可直接拐去博物馆附近的丰储街拼现炸牛排、酱香猪蹄与烤烙馍。',
+      pro: '圣百年（青年路店）紧邻戏马台最省路；玉梅周记（湖北路店）24h 口碑老店，汤汁拌饭绝杀。',
+      con: '⚠️ 热量炸弹、重油偏甜腻！不喜肥肉的人建议 3 人分食 1–2 块；周记高峰期空间局促常需站着等座。',
+      nav: [{l:'圣百年把子肉',q:'圣百年把子肉 青年路'},{l:'玉梅周记把子肉',q:'玉梅周记把子肉 湖北路',soft:true},{l:'丰储街',q:'丰储街 徐州',soft:true}]
+    },
+    {
+      time: '13:15 – 14:35', title: '戏马台 · 户部山古民居',
+      tags: [{t:'戏马台免费扫码',c:'ok'},{t:'民俗馆核心院落约 ¥25'}],
+      text: '距博物馆仅 600 米。先登项羽筑台演武的戏马台俯瞰老城（下午斜阳打红墙石阶极飒），再漫步户部山古民居街区；如想细看崔家大院/徐州民俗博物馆可现场购票。',
+      nav: [{l:'导航戏马台',q:'戏马台 徐州'},{l:'户部山古民居',q:'户部山古民居',soft:true}]
+    },
+    {
+      time: '14:45 – 16:15', title: '云龙山北门登顶 → 放鹤亭 → 观景台',
+      photo: './assets/day2_yunlong_view.jpg', photoCap: '云龙山观景台俯瞰云龙湖日落',
+      tags: [{t:'免费登山',c:'ok'},{t:'海拔仅 142m'},{t:'北门进零折返'}],
+      text: '从徐博正对面云龙山北门平缓上山，约 25 分钟即抵山顶观景台，沿途经过苏轼放鹤亭、东坡石床与兴化禅寺。',
+      transit: '索道勘误：索道西站在云龙湖东岸（果树盆艺园/湖东路侧），不在博物馆门口，且冬季大风易停运。从北门步行登顶再向西走下山至云龙湖仅 15–20 分钟，省时零折返！',
+      nav: [{l:'云龙山北门',q:'云龙山北门'},{l:'山顶观景台',q:'云龙山观景台',soft:true}]
+    },
+    {
+      time: '16:15 – 17:25', title: '云龙湖日落 · 音乐桥看红嘴鸥',
+      tags: [{t:'5A 免费',c:'ok'},{t:'日落约 17:12',c:'gold'},{t:'冬季限定红嘴鸥'}],
+      text: '先俯瞰「一城青山半城湖」夕照金光，再下至湖东路/音乐桥近距离看越冬红嘴鸥。17:25 蓝调结束立刻打车撤离，天黑后湖风刺骨！',
+      nav: [{l:'云龙湖·音乐桥',q:'云龙湖 音乐桥'}]
+    },
+    {
+      time: '17:45 – 19:20', title: '晚饭：徐州羊肉汤 + 烙馍 / 反手烧饼',
+      tags: [{t:'冬日续命刚需',c:'em'},{t:'必加辣椒羊油'}],
+      text: '自然慢熬浓白不膻、飘红亮辣椒羊油，喝完从头暖到脚！建议配反手烧饼、烙馍与炒绿豆芽。',
+      pro: '三中高皇羊肉馆（民主北路中学街，离酒店极近）本地顶流，羊腿肉超足、10 元炒绿豆芽惊艳；七百岁（湖滨店）距云龙湖最近且环境规整游客友好。',
+      con: '三中高皇高峰必排队、拼桌、阿姨忙不过来服务较粗放；警惕惨白无鲜香的粉剂勾兑假白汤。',
+      nav: [{l:'三中高皇羊肉馆',q:'三中高皇羊肉馆'},{l:'七百岁(湖滨店)',q:'七百岁羊肉馆 湖滨店'},{l:'青年路羊肉馆',q:'青年路羊肉馆',soft:true}]
+    },
+    {
+      time: '20:30 起（灵魂夜宵）', title: '徐州炭火烧烤 + 甜醋 + 手擀面',
+      photo: './assets/food_bbq.jpg', photoCap: '徐州炭火小炉烧烤与烙馍甜醋夜景',
+      tags: [{t:'鲜切白串',c:'em'},{t:'油包肝+甜醋'},{t:'手擀面收尾'}],
+      text: '来徐州不吃烧烤等于白来！3 人点二三十串小山羊白串、油包肝、烤面筋、黄油面包，蘸甜醋卷烙馍，最后一人半碗手擀面收尾。',
+      pro: '绿地三只羊（户部山店）干净无烟炉、标准非遗白串，游客友好；木生火（民富园总店）明档口碑极稳；方方烧烤（彭城壹号店）大店热闹且可步行回酒店。',
+      con: '方方周末节假日排队夸张且部分菜品为半成品；绿地三只羊部分老饕嫌偏连锁商业化。',
+      nav: [{l:'方方烧烤',q:'方方烧烤 彭城壹号'},{l:'绿地三只羊',q:'绿地三只羊羊肉串 户部山'},{l:'木生火烧烤',q:'木生火烧烤 民富园',soft:true}]
+    }
+  ],
+  '3': [
+    {
+      time: '08:00 – 08:55', title: '早餐 + 退房 + 市区买齐伴手礼',
+      photo: './assets/food_suanbaoyu_pastry.jpg', photoCap: '蒜爆鱼与徐州传统手工糕点视觉',
+      tags: [{t:'东站无现做老字号',c:'gold'},{t:'高铁可正常过安检'}],
+      text: '趁仍在庆云桥酒店市区片区，把伴手礼一次买齐装箱：① 永康糕点（夹河街老店）：羊角蜜、蜜三刀/蜜套环、枣泥糕、紫菜肉松饼、桃酥；② 苏宁广场地下超市：金氏黑猫小孩酥礼盒。',
+      pro: '本地人从小吃到大的老字号，价格实在、送礼体面。',
+      con: '传统中式糕点偏油偏甜，放置超 3–5 天会回潮变干，建议按需适量采购！',
+      transit: '行李东线推荐：退房直接带箱打车去城东汉文化景区（约 25 分钟），将箱子寄存南门游客中心（出发前建议致电确认大件柜，备选「途简单」小程序），零折返！',
+      nav: [{l:'永康糕点(夹河街)',q:'永康糕点 夹河街'},{l:'苏宁广场买小孩酥',q:'徐州苏宁广场',soft:true}]
+    },
+    {
+      time: '09:15 – 12:15', title: '徐州汉文化景区（狮子山楚王陵 + 兵马俑）',
+      photo: './assets/day3_chuwang_tomb.jpg', photoCap: '汉代王陵地下石雕甬道与兵马俑概念图',
+      tags: [{t:'联票 ¥90（平台约 ¥75）',c:'em'},{t:'南门进',c:'teal'},{t:'冬季 08:30–17:00'}],
+      text: '徐州两汉文化最震撼的实地遗址：狮子山楚王陵（掏空山体凿建的地下玄宫）→ 汉兵马俑博物馆（比秦俑更灵动传神）→ 水下兵马俑 → 汉画像石长廊。地宫阴冷多台阶，穿暖防滑。',
+      pro: '走进真王陵甬道视觉震撼极强，配讲解（拼团 ¥30–50/人含耳麦）体验翻倍。',
+      con: '园区面积大很费腿，不听讲解会觉得看空洞石壁略枯燥。注意没有「狮子山地铁站」，3 人打车直达南门最优。',
+      nav: [{l:'汉文化景区南门',q:'徐州汉文化景区 南门'}]
+    },
+    {
+      time: '12:30 – 13:50', title: '东区午饭：云龙万达周边简餐',
+      tags: [{t:'顺路补能',c:'ok'}],
+      text: '顺路去云龙万达商圈吃午饭休息，推荐王家味炒鸡店或徐州老牌肉酱米线（阿宇/联合米线复兴南路方向，加响铃卷与卤蛋绝配，清淡口提前说少放肉酱）。',
+      nav: [{l:'云龙万达广场',q:'云龙万达广场 徐州'}]
+    },
+    {
+      time: '14:05 – 15:40', title: '宝莲寺（盛唐红墙金顶 · 晴天大片）',
+      photo: './assets/day3_baolian.jpg', photoCap: '晴朗冬日宝莲寺盛唐红墙建筑设计图',
+      tags: [{t:'免费 · 免预约',c:'ok'},{t:'1/3 晴天极出片',c:'gold'},{t:'距东站仅 15–20min'}],
+      text: '1/3 是三日中最晴朗的一天！下午 45° 阳光斜射通天阁九重檐廊道与大面积红墙极其出片。进门可领免费清香，并尝一碗清淡热素面正好给前两天的重油重辣肠胃“松口气”。',
+      pro: '建筑宏伟禅意十足，与汉文化景区、徐州东站同处东线极其顺路！',
+      con: '小红书评价偏向“纯粹建筑拍照打卡点”，游玩内容单一，留 1–1.5 小时刚刚好。',
+      nav: [{l:'导航宝莲寺',q:'徐州宝莲寺'}]
+    },
+    {
+      time: '15:45 – 16:40 前抵达车站', title: '徐州东站（务必从「东广场」进站）',
+      tags: [{t:'东广场进站',c:'em'},{t:'7A7B 检票口'},{t:'17:43 G1562 返津'}],
+      text: '元旦返程日（周日）客流大，请留足 40 分钟以上安检余量。17:43 发车，20:25 抵达「天津西站」（切勿看成去程的天津南站！）。',
+      transit: '从宝莲寺打车约 15–20 分钟直达东广场；若行李寄酒店需回庆云桥取箱，最晚 15:35 出发，堵车立刻改乘 2 号线→1 号线（约 35–40 分钟）。',
+      nav: [{l:'徐州东站·东广场',q:'徐州东站 东广场'}]
+    }
+  ],
+  'alt': [
+    {
+      time: '08:30 – 10:30', title: '硬核加场：城北龟山汉墓（含点石园 & 圣旨博物馆）',
+      photo: './assets/day3_chuwang_tomb.jpg', photoCap: '西汉楚王墓道工程奇观氛围图',
+      tags: [{t:'¥72–80/人',c:'gold'},{t:'放弃宝莲寺',c:'warn'}],
+      text: '如果你们三人都坚持要把“两汉三绝”（徐博+狮子山+龟山）一天全刷完，可将 1/3 上午拆分为城北龟山汉墓（看误差仅 5 毫米的 83 米平行墓道）+ 城东汉文化景区。',
+      transit: '2 号线「九里山站」下车仍需打车 10 分钟，建议 08:10 直接从酒店打车赴龟山汉墓 → 10:45 跨城打车赴汉文化景区（约 10–12km）→ 11:15–14:15 逛完简餐 → 15:50 奔东广场。',
+      pro: '古代地下建筑精度奇迹，听讲解非常起鸡皮疙瘩。',
+      con: '不听讲解极容易觉得“花 80 块看空山洞”；且需放弃晴天绝美的宝莲寺，午饭时间也被极度压缩。',
+      nav: [{l:'导航龟山汉墓',q:'龟山汉墓'}]
+    }
+  ]
+};
+
+// 随路吃（顺路吃）片区数据
+const SHOPS = [
+  { name:'三中高皇羊肉馆', zone:'庆云桥·酒店', hours:'10:30–14:30, 17:00–21:30', when:'1/2 晚从云龙湖回酒店顺路', must:'羊肉汤(加辣椒羊油) · 蘸羊肉 · 反手烧饼 · 10元锅气炒绿豆芽 · 炒羊肚', pro:'门头极低调但本地顶流神仙店，羊腿肉超足、汤醇鲜美、炒豆芽惊艳。', con:'饭点必排大队且常拼桌，阿姨忙不过来服务较粗放，大排档环境。', q:92, e:48, f:74, nav:'三中高皇羊肉馆' },
+  { name:'方方烧烤（彭城壹号店）', zone:'庆云桥·酒店', hours:'11:00–次日01:00', when:'逛完彭城/苏宁广场步行回酒店', must:'烤羊肉串 · 黄油面包 · 烤板筋 · 烤鸡翅 · 手擀面', pro:'体量大、菜品选择极多、烟火气十足，离庆云桥酒店近。', con:'节假日排队夸张偏嘈杂；部分菜品为明档半成品自选，老饕觉得略商业化。', q:90, e:64, f:82, nav:'方方烧烤 彭城壹号' },
+  { name:'小两口地锅鸡（文亭金座店）', zone:'庆云桥·酒店', hours:'10:30–22:00', when:'1/1 晚从回龙窝回酒店顺路', must:'地锅鸡加贴饼 · 烧饼夹虾球', pro:'区位极便利、出品稳定、烧饼夹虾球深受年轻人喜爱。', con:'晚高峰建议 17:30 线上提前拿号，口味略偏咸辣。', q:76, e:75, f:88, nav:'小两口地锅鸡 文亭金座' },
+  { name:'玉梅周记把子肉（湖北路店）', zone:'庆云桥·酒店', hours:'24 小时营业', when:'深夜想补口把子肉或错峰就餐', must:'带皮把子肉 · 方块肉 · 虎皮青椒 · 兰花干 · 素鸡', pro:'炖得软烂入口即化，浓郁肉汤浇饭是顶级碳水杀手。', con:'重油偏甜腻，不喜肥肉请 3 人分食；饭点空间局促常需站着等座。', q:78, e:52, f:72, nav:'玉梅周记把子肉 湖北路' },
+  { name:'永康糕点（夹河街老店）', zone:'庆云桥·酒店', hours:'建议 1/3 上午现买', when:'1/3 退房采买伴手礼', must:'羊角蜜 · 蜜三刀/蜜套环 · 枣泥糕 · 紫菜肉松饼 · 桃酥', pro:'老徐州人从小吃到大，手工现做价格实惠。', con:'传统酥点偏油偏甜，久放易干受潮，按需适量买！', q:68, e:62, f:86, nav:'永康糕点 夹河街' },
+  { name:'老徐州蒜爆鱼（回龙窝店）', zone:'回龙窝·户部山', hours:'午晚市常规营业', when:'1/1 逛完回龙窝直接就餐', must:'招牌蒜爆鱼 · 地锅小炒', pro:'环境古色古香、热油激发海量蒜香，鱼肉鲜嫩酸甜微辣巨下饭。', con:'景区内假期等位较多，蒜味极重吃完记得备口香糖。', q:74, e:84, f:92, nav:'老徐州蒜爆鱼 回龙窝' },
+  { name:'大张烙馍村（户部山店）', zone:'回龙窝·户部山', hours:'午晚市常规营业', when:'游客初探徐州菜一站式聚餐', must:'烙馍卷馓子 · 辣椒炒肉 · 地锅鸡', pro:'地标性徐州餐饮，烙馍筋道、上菜特色吆喝氛围拉满。', con:'客流量大较吵闹，带浓厚游客属性，菜量极大注意少点。', q:80, e:78, f:90, nav:'大张烙馍村 户部山' },
+  { name:'绿地三只羊（户部山店）', zone:'回龙窝·户部山', hours:'16:00–次日02:00', when:'1/2 晚想舒舒服服吃烧烤', must:'非遗白串 · 油包肝 · 烤面筋 · 烙馍', pro:'无烟小炉自烤、克重标准化、环境比路边摊干净太多，游客友好。', con:'部分本地老饕嫌偏连锁商业化，少了老巷子江湖气。', q:72, e:85, f:94, nav:'绿地三只羊羊肉串 户部山' },
+  { name:'圣百年把子肉（青年路店）', zone:'回龙窝·户部山', hours:'午晚市', when:'1/2 逛戏马台/户部山午饭', must:'把子肉 · 四喜丸子 · 虎皮辣椒', pro:'离戏马台极近、出餐极快不耽误下午爬云龙山。', con:'同样重油偏咸，记得多配清爽素菜。', q:62, e:65, f:80, nav:'圣百年把子肉 青年路' },
+  { name:'青年路羊肉馆 / 刘五羊肉馆', zone:'回龙窝·户部山', hours:'早至晚市', when:'户部山周边喝羊汤备选', must:'羊肉汤 · 麻香蘸料羊肉 · 烧饼', pro:'老城核心地段老字号，刘五离戏马台步行即达。', con:'高峰需等位，环境为老式社区馆子风格。', q:68, e:58, f:78, nav:'青年路羊肉馆' },
+  { name:'马市街食它汤店（解放路店）', zone:'徐博·云龙山湖', hours:'05:30–13:30（售完止）', when:'1/2 进徐州博物馆前早餐', must:'鸡汤麦仁饣它汤 · 八股油条 · 煎包', pro:'徐州非遗金字招牌，距徐博仅 700m，出餐较快暖身。', con:'拥挤抢座；胡椒味重且勾芡浓稠，外地人接受度两极分化。', q:82, e:45, f:62, nav:'马市街食它汤店 解放路店' },
+  { name:'两来风（文亭街店）', zone:'徐博·云龙山湖', hours:'06:00–14:00, 16:30–21:00', when:'早午晚均可补吃徐州早餐', must:'胡椒辣汤 · 水煎包 · 牛肉锅贴', pro:'煎包锅贴酥脆汁多几乎零差评，早午晚都能吃到。', con:'辣汤外观黑乎乎胡椒味冲，部分外地游客吐槽喝不惯；高峰靠自己抢座。', q:76, e:56, f:68, nav:'两来风 文亭街店' },
+  { name:'七百岁羊肉馆（湖滨店）', zone:'徐博·云龙山湖', hours:'常规午晚市', when:'1/2 看完云龙湖日落立刻暖胃', must:'奶白羊肉汤 · 烙馍 · 羊杂', pro:'距云龙湖最近，汤底自然醇白不膻，环境规整对游客最友好。', con:'相比三中高皇老店少了点市井苍蝇馆子的烟火气。', q:58, e:84, f:94, nav:'七百岁羊肉馆 湖滨店' },
+  { name:'忠立·百味地锅鸡（夹河西街店）', zone:'徐博·云龙山湖', hours:'10:30–21:30', when:'湖山/市区高性价比硬菜', must:'地锅鸡 · 贴饼（喝饼）', pro:'本地人常去、性价比与肉质俱佳，排队压力远小于老家地锅。', con:'典型街边老店环境，高峰略显凌乱。', q:66, e:60, f:84, nav:'忠立百味地锅鸡 夹河西街' },
+  { name:'老家地锅（市民广场店）', zone:'徐博·云龙山湖', hours:'10:30–14:00, 17:00–21:30', when:'打卡纪录片顶流地锅鸡', must:'散养老母鸡地锅 · 锅边脆饼', pro:'徐州地锅鸡天花板，现杀现炒酱香厚重，饼子一面酥脆一面吸汁。', con:'假期排队极为夸张、服务易跟不上，必须提前拿号！', q:96, e:58, f:76, nav:'老家地锅 市民广场店' },
+  { name:'木生火烧烤（民富园总店）', zone:'徐博·云龙山湖', hours:'16:00–次日02:00', when:'1/2 专程打车吃口碑顶流夜宵', must:'白串 · 油包肝+甜醋 · 烤鸡翅 · 解腻蛙鱼', pro:'明档现切食材新鲜，本地人复购极高，口碑比连锁店更扎实。', con:'饭点一位难求；注意认准总店，个别分店品控有波动。', q:84, e:70, f:90, nav:'木生火烧烤 民富园' },
+  { name:'富国街碳水夜市摊群', zone:'富国街·丰储街', hours:'11:00–23:00+', when:'逛苏宁/彭城广场顺路扫街', must:'酸辣蛙鱼 · 三合一凉皮 · 铁板肉 · 卤大肠头 · 鸡汤臭豆腐', pro:'年轻潮流选择极密，离庆云桥酒店最近。', con:'节假日挤到挪不开脚，网红摊溢价偏高且卫生参差。', q:92, e:46, f:80, nav:'富国街 徐州' },
+  { name:'丰储街老字号小吃群', zone:'富国街·丰储街', hours:'10:00–深夜', when:'1/2 徐博周边烟火午/晚扫街', must:'现炸牛排 · 酱香猪蹄 · 潘记红烧肉 · 烤烙馍', pro:'老徐州记忆集合地，炸牛排酥脆、猪蹄脱骨爆汁。', con:'老街偏旧油烟重，高峰需端着边走边吃。', q:84, e:40, f:78, nav:'丰储街 徐州' },
+  { name:'宝莲寺素面馆', zone:'城东·汉文化·宝莲寺', hours:'寺庙开放时段', when:'1/3 午后逛宝莲寺顺路解腻', must:'清淡素斋面', pro:'清淡鲜香、给三天重油重辣肠胃彻底放松。', con:'定位为参拜顺路简餐，勿用大餐期待衡量。', q:42, e:78, f:90, nav:'徐州宝莲寺' },
+  { name:'王家味炒鸡 / 曹记烧烤（万达周边）', zone:'城东·汉文化·宝莲寺', hours:'午晚市常规', when:'1/3 逛完汉文化景区午饭', must:'香辣炒鸡 · 烧烤（若傍晚留城东）', pro:'大众点评城东高人气老牌，离云龙万达与东站均顺路。', con:'口味较重偏咸辣，点菜先问清鸡份量。', q:65, e:68, f:82, nav:'云龙万达广场 徐州' },
+  { name:'阿宇米线 / 联合米线', zone:'城东·汉文化·宝莲寺', hours:'早午晚市', when:'东线返程前嗦碗地道徐州米线', must:'老式肉酱米线 · 响铃卷 · 卤蛋', pro:'粗而劲道、肉酱厚重酸辣开胃，加响铃卷吸满汤汁绝了！', con:'偏咸重口，淡口务必叮嘱老板「少放肉酱、少盐」。', q:58, e:62, f:85, nav:'联合米线 复兴南路 徐州' },
+  { name:'龟山汉墓周边农家小馆', zone:'城北·龟山汉墓', hours:'白天营业', when:'仅限硬核备选路线充能过渡', must:'快手羊肉汤 · 鸭血粉丝 · 家常地锅', pro:'景区门口快速垫肚子省时间。', con:'不建议硬吃大餐，逛完打车 10–15 分钟回市中心吃正规口碑老店！', q:35, e:52, f:68, nav:'龟山汉墓' }
+];
+
+// 美食精选图集
+const FOOD_GALLERY = [
+  { img: './assets/food_diguoji.jpg', cap: '镇城硬菜 · 地锅鸡配焦脆喝饼' },
+  { img: './assets/food_bbq.jpg', cap: '夜宵王者 · 炭火白串蘸甜醋' },
+  { img: './assets/food_tang.jpg', cap: '晨间非遗 · 饣它汤 & 奶白羊汤' },
+  { img: './assets/food_bazirou_snacks.jpg', cap: '碳水三重奏 · 把子肉 / 蛙鱼 / 烙馍卷馓子' },
+  { img: './assets/food_suanbaoyu_pastry.jpg', cap: '名菜与伴手 · 蒜爆鱼 & 永康手工糕点' }
+];
+
+// TOP 16 不可错失美味榜
+const DISHES = [
+  { rank: '01', name: '徐州地锅鸡', cat: '镇城五大顶流', stars: '★★★★★', accept: '高', acceptCls: 'ok', img: './assets/food_diguoji.jpg', desc: '柴鸡现炒浓酱微辣，铁锅沿整圈贴手工薄饼（喝饼），上半焦脆、下半吸饱鸡汁，灵魂在于饼比肉还抢手。', tip: '避雷：警惕全鸡架缩水的网红店；3 人点小/中份即可。', store: '小两口 / 忠立百味 / 老家地锅', nav: '忠立百味地锅鸡 夹河西街' },
+  { rank: '02', name: '徐州炭火烧烤（擓串）', cat: '镇城五大顶流', stars: '★★★★★', accept: '极高', acceptCls: 'ok', img: './assets/food_bbq.jpg', desc: '鲜切小山羊白串只撒薄盐吃奶香，油包肝配甜醋解腻，烙馍一卷、手擀面收尾，烟火气直接封神。', tip: '避雷：周末大店等位 1–2 小时；选正规店卫生更稳。', store: '木生火 / 绿地三只羊 / 方方', nav: '木生火烧烤 民富园' },
+  { rank: '03', name: '徐州羊肉汤', cat: '镇城五大顶流', stars: '★★★★★', accept: '极高', acceptCls: 'ok', img: './assets/food_tang.jpg', desc: '自然慢熬浓白不膻不腻，飘一勺特制辣椒羊油配反手烧饼或烙馍，-8℃ 元旦冬日续命神物！', tip: '避雷：惨白无鲜香小心粉剂勾兑，认准三中高皇/七百岁。', store: '三中高皇 / 七百岁 / 青年路', nav: '三中高皇羊肉馆' },
+  { rank: '04', name: '徐州把子肉', cat: '镇城五大顶流', stars: '★★★★☆', accept: '中（怕肥慎点）', acceptCls: 'warn', img: './assets/food_bazirou_snacks.jpg', desc: '带皮五花肉老卤慢炖软烂脱骨，浇肉汁拌米饭必配虎皮青椒、兰花干、素鸡与海带结。', tip: '避雷：极度重油偏甜腻！不爱肥肉的 3 人分食 1–2 块即可。', store: '圣百年 / 玉梅周记(24h)', nav: '玉梅周记把子肉 湖北路' },
+  { rank: '05', name: '饣它（shá）汤 & 辣汤', cat: '镇城五大顶流', stars: '★★★★☆', accept: '两极分化！', acceptCls: 'em', desc: '鸡肉麦仁慢熬千年非遗饣它汤 + 鳝鱼骨鸡汤黑胡椒辣汤，徐州人的早间灵魂唤醒仪式，配八股油条/煎包。', tip: '预警：胡椒味极冲且黏稠，外地人常评价两极，务必小碗分尝！', store: '马市街饣它汤 / 两来风', nav: '马市街食它汤店 解放路店' },
+  { rank: '06', name: '蒜爆鱼', cat: '宝藏必吃', stars: '★★★★★', accept: '极高', acceptCls: 'ok', img: './assets/food_suanbaoyu_pastry.jpg', desc: '鲜嫩鱼肉经大火热油激出海量蒜子浓香，酸甜微辣、浓油赤酱，拌米饭或泡饼堪比硬菜顶流。', tip: '小贴士：蒜香极浓郁，吃完备颗口香糖。', store: '老徐州蒜爆鱼（回龙窝店）', nav: '老徐州蒜爆鱼 回龙窝' },
+  { rank: '07', name: '烙馍卷馓子', cat: '宝藏必吃', stars: '★★★★★', accept: '极高', acceptCls: 'ok', desc: '徐州碳水美学巅峰：极薄极具韧性的手擀烙馍，卷起金黄酥脆蝴蝶馓子 + 咸菜/辣椒炒肉，外软内酥。', tip: '避雷：景区门口烙馍溢价高易硬，菜市场或大张烙馍村更香。', store: '大张烙馍村 / 老城菜市场', nav: '大张烙馍村 户部山' },
+  { rank: '08', name: '酸辣蛙鱼', cat: '宝藏必吃', stars: '★★★★★', accept: '极高', acceptCls: 'ok', desc: '跟青蛙无关！红薯淀粉熬制漏成蝌蚪状凉粉，拌秘制酱醋、辣油、蒜泥、榨菜碎与花生碎，酸辣爽滑极解腻。', tip: '推荐：富国街、木生火烧烤内均可吃到解腻版！', store: '富国街夜市摊群', nav: '富国街 徐州' },
+  { rank: '09', name: '徐州肉酱米线', cat: '宝藏必吃', stars: '★★★★☆', accept: '高（偏咸）', acceptCls: 'ok', desc: '与云南米线迥异，偏粗劲道，靠浓厚肉酱与那一勺香醋提魂，必加响铃卷与卤蛋吸饱汤汁。', tip: '小贴士：清淡口主动跟老板说“少放肉酱、少盐”。', store: '阿宇米线 / 联合米线', nav: '联合米线 复兴南路 徐州' },
+  { rank: '10', name: '丰储街现炸牛排', cat: '宝藏必吃', stars: '★★★★☆', accept: '极高', acceptCls: 'ok', desc: '并非西餐厚切牛排，而是市井宝藏裹薄糊炸大肉排，金黄酥脆猛撒孜然辣椒面，逛街罪恶快乐！', tip: '建议：趁热吃外壳最咔滋作响。', store: '丰储街老牌炸牛排摊', nav: '丰储街 徐州' },
+  { rank: '11', name: '酱香猪蹄 / 潘记红烧肉', cat: '宝藏必吃', stars: '★★★★☆', accept: '高', acceptCls: 'ok', desc: '丰储街代表卤味，文火慢炖软烂脱骨，胶原蛋白融进浓油赤酱，一抿化口。', tip: '建议：三人合买一只分着啃最过瘾不腻。', store: '丰储街老街摊铺', nav: '丰储街 徐州' },
+  { rank: '12', name: '油烫鸭', cat: '宝藏必吃', stars: '★★★★☆', accept: '极高', acceptCls: 'ok', desc: '热油烫至外皮紧致微脆，淋特制酱卤汁，咸甜油润，老徐州菜市场熟食摊抢手货。', tip: '适合打包半只回酒店配剧吃或带高铁当加菜。', store: '老小区/菜市场熟食摊', nav: '黄河新村 徐州' },
+  { rank: '13', name: '反手烧饼 & 八股油条 & 水煎包', cat: '宝藏必吃', stars: '★★★★☆', accept: '极高', acceptCls: 'ok', desc: '徐州硬核早点铁三角，刚出炉酥到掉渣，尤其是底脆爆汁的水煎包与牛肉锅贴，几乎零差评！', tip: '最佳搭配：配羊汤或马市街/两来风热汤。', store: '两来风 / 三中高皇 / 老街摊', nav: '两来风 文亭街店' },
+  { rank: '14', name: '三合一凉皮', cat: '宝藏必吃', stars: '★★★★☆', accept: '极高', acceptCls: 'ok', desc: '凉皮 + 面条 + 牛筋面混搭醇厚麻酱，酸甜开胃，吃腻肉食地锅的救星。', tip: '推荐：逛富国街或苏宁广场商圈顺手买一份。', store: '富国街笑笑凉皮等', nav: '富国街 徐州' },
+  { rank: '15', name: '霸王别姬 & 羊方藏鱼', cat: '非遗大菜', stars: '★★★★☆', accept: '高（需预订）', acceptCls: 'gold', desc: '徐州古典顶级非遗双绝：甲鱼炖土鸡（霸王别姬）与古法羊肉藏鲜鱼（汉字“鲜”来源），工艺繁复。', tip: '避雷：普通小馆难吃到正宗版，需提前 1 天电话预订！', store: '三滴宴 / 彭城饭店 / 明阁', nav: '徐州彭城饭店' },
+  { rank: '16', name: '永康糕点 & 金氏黑猫小孩酥', cat: '伴手礼', stars: '★★★★★', accept: '极高', acceptCls: 'ok', desc: '羊角蜜、蜜三刀、枣泥糕、桃酥与入口即化的花生芝麻酥糖（小孩酥），另有桂花酥卷同样清香。', tip: '避雷：趁 1/3 上午在市区老字号与苏宁超市买，别囤太多易受潮。', store: '永康糕点(夹河街) / 苏宁超市', nav: '永康糕点 夹河街' }
+];
+
+// 口碑红黑榜：景点
+const SPOT_REVIEWS = [
+  { name:'徐州博物馆', score:'必去 ★★★★★', pro:'免费但文物含金量封神（金缕玉衣/S形玉龙/表情包陶俑），全室内暖气十足。', con:'“根本约不上！”放票即秒光，很多游客到门口才傻眼；旁边的乾隆行宫偏小勿抱太高预期。', solve:'解药：蹲守 08:50–09:20 / 12:00 / 16:30 退票捡漏或查官方特展票，拒绝第三方代抢。' },
+  { name:'汉文化景区（狮子山楚王陵）', score:'震撼 ★★★★☆', pro:'真正掏空山体凿建的西汉王陵地宫与灵动汉兵马俑，比普通展馆更具沉浸震撼。', con:'园区极大非常耗腿，地宫阴冷多台阶，且与龟山汉墓有部分同质化；门票偏贵。', solve:'解药：强烈建议请讲解（拼团 ¥30–50/人）；只选 1 座王陵时它与徐博互补最强。' },
+  { name:'龟山汉墓', score:'奇迹 ★★★★☆', pro:'83 米平行墓道误差仅 5 毫米，“东方金字塔”古代工程精度令人起鸡皮疙瘩。', con:'票价约 80 元略贵，不听讲解就是“花几十块看几个空山洞石头”，无历史兴趣者易无聊。', solve:'解药：三分看七分听，必蹭/必请讲解员！仅推荐作为硬核备选加场。' },
+  { name:'宝莲寺', score:'出片 ★★★★☆', pro:'免费盛唐红墙金顶宏伟震撼，通天阁九重檐廊道拍照极出片，免费赠香 + 可吃素面。', con:'部分网友觉得商业化气息略明显，除了烧香和拍照外深度游玩内容比较单一。', solve:'解药：精准定位为「纯粹晴日建筑大片打卡点」，1/3 下午留 1–1.5h 拍完顺路去东站！' },
+  { name:'回龙窝 & 户部山', score:'氛围 ★★★★☆', pro:'明清院落青砖黛瓦，傍晚红灯笼亮灯极其出片；紧邻戏马台与美食老店。', con:'空间小而精，节假日人头攒动，部分文创/奶茶/小吃同质化略高。', solve:'解药：卡死 17:10–18:00 蓝调亮灯时段拍照 + 仰拍避开人群，不逛全天。' },
+  { name:'云龙山 & 云龙湖', score:'疗愈 ★★★★★', pro:'免费 5A 山水画卷，山顶俯瞰“一城青山半城湖”，冬季音乐桥还有越冬红嘴鸥！', con:'冬天湖风硬到刺骨；网上不少攻略误写索道在博物馆门口害人绕远。', solve:'解药：博物馆对面北门平缓上山再西下至湖边，17:25 拍完橘子海立刻打车走。' }
+];
+
+// 口碑红黑榜：餐饮老店
+const FOOD_REVIEWS = [
+  { name:'老家地锅', score:'顶流', pro:'纪录片级地锅鸡天花板，现杀现炒酱香浓郁，锅边贴饼一面脆一面浸汁。', con:'节假日排队极其夸张、环境吵杂、服务偶有跟不上。', q:96, f:76 },
+  { name:'忠立·百味地锅鸡', score:'本地稳', pro:'本地人认可度高，鸡肉紧实、调味厚重不齁咸，性价比高于网红总店。', con:'社区街边店风格，高峰期环境略凌乱。', q:66, f:84 },
+  { name:'三中高皇羊肉馆', score:'神仙老店', pro:'门头低调但羊肉超足、汤鲜醇厚，10 元炒绿豆芽与炒羊肚锅气惊艳。', con:'旺季排大队需拼桌，阿姨忙不过来服务较粗放。', q:92, f:74 },
+  { name:'七百岁羊肉馆（湖滨店）', score:'游客友好', pro:'距云龙湖最近，汤色自然浓白不膻，环境规整干净无需风口等座。', con:'市井烟火气略淡于老街苍蝇馆子。', q:58, f:94 },
+  { name:'方方烧烤', score:'热闹大店', pro:'体量大、菜品极丰富，黄油面包/羊肉串/板筋基本不踩雷，距酒店近。', con:'高峰排队夸张且较嘈杂，部分为自选半成品。', q:90, f:82 },
+  { name:'木生火烧烤', score:'综合口碑', pro:'明档现切新鲜，白串奶香十足、油包肝配甜醋与蛙鱼好评极高。', con:'饭点一位难求；个别分店品控波动略不如总店。', q:84, f:90 },
+  { name:'绿地三只羊', score:'省心连锁', pro:'无烟小炉、标准克重非遗白串，卫生环境远胜路边摊，外地人最安心。', con:'部分老饕吐槽连锁商业化，少了老巷破店氛围。', q:72, f:94 },
+  { name:'马市街饣它汤', score:'非遗早餐', pro:'百年金字招牌，鸡汤麦仁浓稠暖胃，距徐博 700 米位置无敌。', con:'人多抢座嘈杂；胡椒味重黏稠，部分外地人吃不惯。', q:82, f:62 },
+  { name:'两来风（文亭街店）', score:'煎包绝了', pro:'早午晚均营业，水煎包与牛肉锅贴酥脆汁多几乎零差评。', con:'黑胡椒辣汤卖相暗沉呛口，评价两极分化；高峰全靠自助抢座。', q:76, f:68 },
+  { name:'玉梅周记把子肉', score:'下饭王者', pro:'24h 营业，肥瘦相间炖至入口即化，肉汤浇饭配青椒素鸡超爽。', con:'极度重油甜腻、热量炸弹；高峰座位局促常站着等位。', q:78, f:72 },
+  { name:'永康糕点（夹河街）', score:'怀旧伴手', pro:'本地老字号手工现做，羊角蜜/蜜三刀/枣泥糕/桃酥价格实在。', con:'偏油偏甜，久放超 3–5 天会干硬或受潮。', q:68, f:86 },
+  { name:'富国街 / 丰储街', score:'碳水宇宙', pro:'蛙鱼、三合一凉皮、现炸牛排、酱香猪蹄一站扫齐，烟火气满分。', con:'假期挤爆排队久，个别网红摊溢价明显、卫生环境一般。', q:90, f:79 }
+];
+
+// 预算选项（3 人合计）
+const BUDGET_ITEMS = [
+  { id:'train', label:'高铁往返票（已支付：G1223 ¥879 + G1562 ¥963）', min:1842, max:1842, checked:true, locked:true },
+  { id:'han', label:'徐州汉文化景区联票 × 3（线上约 ¥75–门市 ¥90）', min:225, max:270, checked:true },
+  { id:'guide', label:'博物馆 + 汉文化景区拼团讲解/导览 × 3', min:150, max:300, checked:true },
+  { id:'food', label:'3 日全部餐饮美食（地锅/把子肉/羊汤/烧烤/早餐/小吃）', min:900, max:1250, checked:true },
+  { id:'taxi', label:'市内打车 + 地铁（3 人均摊）', min:160, max:280, checked:true },
+  { id:'gift', label:'伴手礼（永康糕点 + 金氏黑猫小孩酥）', min:100, max:200, checked:true },
+  { id:'folk', label:'户部山民俗博物馆核心院落（约 ¥25 × 3，可选）', min:75, max:75, checked:false },
+  { id:'cable', label:'云龙山索道单程（约 ¥40 × 3，冬季大风可能停运，可选）', min:120, max:120, checked:false },
+  { id:'guishan', label:'龟山汉墓联票（¥72–80 × 3，仅硬核备选）', min:216, max:240, checked:false }
+];
+
+// 行前清单（2026-12-29 实时更新）
+const CHECKLIST = [
+  '【12/29 立即】查「徐州博物馆」公众号 1/2 余票，未约到立刻盯 08:50–09:20 / 12:00 / 16:30 退票捡漏或查官方特展票',
+  '线上预购 1/3「徐州汉文化景区」联票（3 人，平台约 ¥75/人更划算）',
+  '致电智享家酒店（庆云桥店）确认 1/1–1/2 两晚、3 人床型及 1/3 寄存行李政策',
+  '致电汉文化景区南门确认 1/3 大件行李箱能否寄存（备选「途简单」小程序周边寄存点）',
+  '提前 1 天查「老家/小两口地锅鸡」或「三中高皇」是否支持线上取号（防元旦长队）',
+  '微信/支付宝提前开通「徐州地铁」乘车码',
+  '带齐 3 人二代身份证原件（高铁、博物馆、汉墓必刷）',
+  '强冷空气防寒包：加厚羽绒服、羊毛帽、围巾、触屏手套、暖宝宝（贴腰腹+手机背面）、防滑鞋',
+  '充电宝、保温杯（博物馆有热水）、常用肠胃药（防三天重油重辣）、口香糖（吃完蒜爆鱼用）',
+  '12/31 晚与 1/2 晚复核徐州实时天气预报（确认元旦冰冻与阵风等级）'
+];
+
+// ==================== 2. 状态与工具方法 ====================
+const STORAGE_THEME = 'xz_rb_2027_theme';
+const STORAGE_CHECK = 'xz_rb_2027_check_v3_';
+let currentMapDay = 'all';
+let currentMapNode = 'huilongwo';
+let currentStrategy = 'balanced';
+let currentDayTab = '1';
+let currentZone = '全部';
+let currentDishCat = '全部';
+
+// 通用高德地图唤起 URL
+const amapUrl = (keyword) =>
+  `https://uri.amap.com/search?keyword=${encodeURIComponent(keyword)}&city=320300&callnative=1`;
+
+// 为静态链接绑定高德 URI
+const bindStaticNavLinks = () => {
+  [...document.querySelectorAll('a[data-nav]')].forEach((a) => {
+    a.href = amapUrl(a.dataset.nav ?? '');
+  });
+};
+
+// 视图切换
+const switchView = (viewName) => {
+  [...document.querySelectorAll('#mainTabs .nav-tab')].forEach((b) =>
+    b.classList.toggle('on', b.dataset.view === viewName)
+  );
+  [...document.querySelectorAll('main > .view')].forEach((sec) =>
+    sec.classList.toggle('on', sec.id === `view-${viewName}`)
+  );
+  window.scrollTo({ top: 0, behavior: 'instant' });
+};
+
+// ==================== 3. 渲染交互式 SVG 路线图 ====================
+const renderMapPanel = (nodeId) => {
+  const node = MAP_NODES.find((n) => n.id === nodeId) ?? MAP_NODES[0];
+  const panel = document.getElementById('mapPanel');
+  if (!panel) return;
+  panel.innerHTML = `
+    <div>
+      <span class="map-panel-tag" style="background:${node.color}">${node.tag}</span>
+      <h3>${node.label}</h3>
+      <div class="map-panel-meta tabular">⏱ ${node.time}</div>
+      <div class="map-panel-body">${node.desc}</div>
+      <div class="transit-box" style="margin:0 0 10px"><strong>已核验接驳：</strong>${node.metro}</div>
+      <div class="map-panel-food"><strong>🥢 顺路吃提醒：</strong>${node.food}</div>
+    </div>
+    <div class="links">
+      <a class="go" href="${amapUrl(node.nav)}">高德一键导航</a>
+      <button class="go soft" onclick="switchView('nearby')">查看全部随路吃 →</button>
+    </div>
+  `;
+};
+
+const renderMap = () => {
+  const svg = document.getElementById('routeSvg');
+  if (!svg) return;
+  const edgesHtml = MAP_EDGES.map((edge) => {
+    const active = currentMapDay === 'all' || currentMapDay === edge.day;
+    const d = edge.pts.map(([x, y], i) => `${i === 0 ? 'M' : 'L'}${x} ${y}`).join(' ');
+    return `<path d="${d}" fill="none" stroke="${edge.color}" stroke-width="${active ? 4.5 : 2.2}"
+      stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="${edge.dash}"
+      opacity="${active ? 0.92 : 0.16}" />`;
+  }).join('');
+
+  const nodesHtml = MAP_NODES.map((node) => {
+    const isSel = node.id === currentMapNode;
+    const active = currentMapDay === 'all' || currentMapDay === node.day || (node.id === 'hotel' && currentMapDay !== 'all') || (node.id === 'huilongwo' && currentMapDay === '2');
+    const r = isSel ? 10.5 : 8;
+    const labelX = node.x + (node.lx ?? 0);
+    const labelY = node.y + (node.ly ?? -20);
+    const textW = [...node.label].reduce((acc, ch) => acc + (ch.charCodeAt(0) > 127 ? 11.4 : 6.2), 0);
+    const pillW = Math.max(46, textW + 16);
+    return `
+      <g class="map-node" data-node="${node.id}" opacity="${active ? 1 : 0.3}">
+        ${isSel ? `<circle cx="${node.x}" cy="${node.y}" r="18" fill="${node.color}" opacity="0.24" />` : ''}
+        <circle class="dot" cx="${node.x}" cy="${node.y}" r="${r}" fill="${node.color}" stroke="#fff" stroke-width="2.6" />
+        <rect x="${labelX - pillW / 2}" y="${labelY - 10.5}" width="${pillW}" height="19" rx="9.5"
+          fill="${isSel ? node.color : 'rgba(255,252,247,0.95)'}" stroke="${node.color}" stroke-width="${isSel ? 0 : 1.15}" />
+        <text x="${labelX}" y="${labelY + 3}" text-anchor="middle" font-size="10.8" font-weight="700"
+          fill="${isSel ? '#fff' : '#1e1916'}">${node.label}</text>
+      </g>
+    `;
+  }).join('');
+
+  svg.innerHTML = `${edgesHtml}${nodesHtml}`;
+  [...svg.querySelectorAll('.map-node')].forEach((g) => {
+    g.addEventListener('click', () => {
+      currentMapNode = g.dataset.node ?? currentMapNode;
+      renderMap();
+      renderMapPanel(currentMapNode);
+    });
+  });
+};
+
+// ==================== 4. 渲染 5 套多主题攻略 ====================
+const renderStrategies = () => {
+  const pillsEl = document.getElementById('strategyPills');
+  const contentEl = document.getElementById('strategyContent');
+  if (!pillsEl || !contentEl) return;
+
+  pillsEl.innerHTML = STRATEGIES.map((s) =>
+    `<button class="pill ${s.id === currentStrategy ? 'on' : ''}" data-sid="${s.id}">${s.name}</button>`
+  ).join('');
+  [...pillsEl.querySelectorAll('.pill')].forEach((btn) => {
+    btn.addEventListener('click', () => {
+      currentStrategy = btn.dataset.sid ?? 'balanced';
+      renderStrategies();
+    });
+  });
+
+  const s = STRATEGIES.find((item) => item.id === currentStrategy) ?? STRATEGIES[0];
+  const metersHtml = Object.entries(s.meters).map(([k, v]) => `
+    <div class="meter">
+      <div class="meter-head"><span>${k}指数</span><span class="tabular">${v}</span></div>
+      <div class="meter-track"><div class="meter-fill" style="width:${v}%"></div></div>
+    </div>
+  `).join('');
+
+  const daysHtml = s.days.map((d) => `
+    <div class="sday-card">
+      <div class="sday-head"><b>${d.label}</b><span>${d.sub}</span></div>
+      ${d.items.map(([t, txt]) => `<div class="sitem"><span class="sitem-t">${t}</span><span>${txt}</span></div>`).join('')}
+    </div>
+  `).join('');
+
+  const extraTableHtml = s.extraTable ? `
+    <div class="card" style="margin-top:16px">
+      <div class="card-title">📸 汉服 / 旅拍黄金机位速查表</div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>景点</th><th>推荐穿搭 / 汉服</th><th>小红书黄金光线与构图机位</th></tr></thead>
+          <tbody>${s.extraTable.map(([a, b, c]) => `<tr><td><strong>${a}</strong></td><td>${b}</td><td>${c}</td></tr>`).join('')}</tbody>
+        </table>
+      </div>
+    </div>
+  ` : '';
+
+  contentEl.innerHTML = `
+    <div class="strategy-hero">
+      <div class="strategy-img" data-lightbox="${s.img}" data-cap="${s.name} · 主题视觉">
+        <img src="${s.img}" alt="${s.name}">
+      </div>
+      <div class="strategy-meta">
+        <div>
+          <span class="tag em" style="margin-bottom:8px">${s.badge}</span>
+          <h3>${s.name}</h3>
+          <p style="font-size:14px;color:var(--ink-2);line-height:1.7">${s.tagline}</p>
+          <div class="meter-grid">${metersHtml}</div>
+        </div>
+        <div style="font-size:13px;color:var(--sub);line-height:1.68;padding-top:10px;border-top:1px dashed var(--line)">
+          <strong style="color:var(--ink)">适合人群：</strong>${s.who}<br>
+          <strong style="color:var(--warn)">取舍提示：</strong>${s.cost}
+        </div>
+      </div>
+    </div>
+    <div class="strategy-days">${daysHtml}</div>
+    ${extraTableHtml}
+  `;
+};
+
+// ==================== 5. 渲染逐日详单 ====================
+const renderDaily = () => {
+  const container = document.getElementById('dailyTimeline');
+  if (!container) return;
+  const list = DAILY_DATA[currentDayTab] ?? [];
+  container.innerHTML = list.map((item) => {
+    const hasPhoto = Boolean(item.photo);
+    const tagsHtml = (item.tags ?? []).map((t) => `<span class="tag ${t.c ?? ''}">${t.t}</span>`).join('');
+    const reviewHtml = (item.pro || item.con) ? `
+      <div class="review-split">
+        <div class="rbox pro"><b>✅ 美团 / 小红书高赞亮点</b>${item.pro ?? '—'}</div>
+        <div class="rbox con"><b>⚠️ 网友槽点与避雷提示</b>${item.con ?? '—'}</div>
+      </div>
+    ` : '';
+    const nearbyHtml = item.nearby ? `
+      <div class="nearby-strip">
+        <span><strong>🥢 顺路吃：</strong>${item.nearby}</span>
+        <button class="go soft" onclick="switchView('nearby')">看片区地图</button>
+      </div>
+    ` : '';
+    const navHtml = (item.nav ?? []).map((n) =>
+      `<a class="go ${n.soft ? 'soft' : ''}" href="${amapUrl(n.q)}">${n.l}</a>`
+    ).join('');
+
+    return `
+      <article class="tcard">
+        <div class="tcard-inner ${hasPhoto ? 'with-photo' : ''}">
+          ${hasPhoto ? `<div class="tcard-photo" data-lightbox="${item.photo}" data-cap="${item.photoCap ?? item.title}"><img src="${item.photo}" alt="${item.title}"></div>` : ''}
+          <div class="tcard-body">
+            <div class="tcard-time tabular">${item.time}</div>
+            <h3>${item.title}</h3>
+            <div class="tags">${tagsHtml}</div>
+            <div class="tcard-text">${item.text}</div>
+            ${item.transit ? `<div class="transit-box"><strong>🚇 交通接驳：</strong>${item.transit}</div>` : ''}
+            ${reviewHtml}
+            ${nearbyHtml}
+            ${navHtml ? `<div class="links">${navHtml}</div>` : ''}
+          </div>
+        </div>
+      </article>
+    `;
+  }).join('');
+};
+
+// ==================== 6. 渲染随路吃清单 ====================
+const renderZones = () => {
+  const zones = ['全部', ...new Set(SHOPS.map((s) => s.zone))];
+  const el = document.getElementById('zonePills');
+  if (!el) return;
+  el.innerHTML = zones.map((z) =>
+    `<button class="pill ${z === currentZone ? 'on' : ''}" data-zone="${z}">${z}</button>`
+  ).join('');
+  [...el.querySelectorAll('.pill')].forEach((b) => {
+    b.addEventListener('click', () => {
+      currentZone = b.dataset.zone ?? '全部';
+      renderZones();
+      renderShops();
+    });
+  });
+};
+
+const renderShops = () => {
+  const grid = document.getElementById('shopGrid');
+  const q = (document.getElementById('shopSearch')?.value ?? '').trim().toLowerCase();
+  if (!grid) return;
+
+  const filtered = SHOPS.filter((s) => {
+    const matchZone = currentZone === '全部' || s.zone === currentZone;
+    const hay = `${s.name} ${s.must} ${s.pro} ${s.con} ${s.when} ${s.zone}`.toLowerCase();
+    return matchZone && (!q || hay.includes(q));
+  });
+
+  if (!filtered.length) {
+    grid.innerHTML = `<div class="card" style="grid-column:1/-1;text-align:center;color:var(--sub)">没有匹配「${q}」的老店，换个关键词或切换「全部」试试。</div>`;
+    return;
+  }
+
+  grid.innerHTML = filtered.map((s) => `
+    <div class="shop-card">
+      <div>
+        <div class="shop-top">
+          <h4>${s.name}</h4>
+          <span class="shop-zone">${s.zone}</span>
+        </div>
+        <div class="shop-sub tabular">⏱ ${s.hours} · 🎯 ${s.when}</div>
+        <div class="shop-must"><strong>必点：</strong>${s.must}</div>
+        <div class="shop-bars">
+          <div class="sbar">排队指数 ${s.q}<div class="sbar-track"><i style="width:${s.q}%;background:var(--main)"></i></div></div>
+          <div class="sbar">环境舒适 ${s.e}<div class="sbar-track"><i style="width:${s.e}%;background:var(--teal)"></i></div></div>
+          <div class="sbar">游客友好 ${s.f}<div class="sbar-track"><i style="width:${s.f}%;background:var(--ok)"></i></div></div>
+        </div>
+        <div class="review-split">
+          <div class="rbox pro"><b>✅ 好评</b>${s.pro}</div>
+          <div class="rbox con"><b>⚠️ 避雷</b>${s.con}</div>
+        </div>
+      </div>
+      <div class="links">
+        <a class="go" href="${amapUrl(s.nav)}">高德一键导航</a>
+      </div>
+    </div>
+  `).join('');
+};
+
+// ==================== 7. 渲染不可错失美味榜 ====================
+const renderFoodGallery = () => {
+  const el = document.getElementById('foodGallery');
+  if (!el) return;
+  el.innerHTML = FOOD_GALLERY.map((g) => `
+    <div class="fg-item" data-lightbox="${g.img}" data-cap="${g.cap}">
+      <img src="${g.img}" alt="${g.cap}">
+      <div class="fg-cap">${g.cap}</div>
+    </div>
+  `).join('');
+};
+
+const renderDishPills = () => {
+  const cats = ['全部', ...new Set(DISHES.map((d) => d.cat))];
+  const el = document.getElementById('dishPills');
+  if (!el) return;
+  el.innerHTML = cats.map((c) =>
+    `<button class="pill ${c === currentDishCat ? 'on' : ''}" data-cat="${c}">${c}</button>`
+  ).join('');
+  [...el.querySelectorAll('.pill')].forEach((b) => {
+    b.addEventListener('click', () => {
+      currentDishCat = b.dataset.cat ?? '全部';
+      renderDishPills();
+      renderDishes();
+    });
+  });
+};
+
+const renderDishes = () => {
+  const el = document.getElementById('dishGrid');
+  if (!el) return;
+  const list = DISHES.filter((d) => currentDishCat === '全部' || d.cat === currentDishCat);
+  el.innerHTML = list.map((d) => `
+    <div class="dish-card ${d.img ? 'featured' : ''}">
+      ${d.img ? `<div class="dish-thumb" data-lightbox="${d.img}" data-cap="${d.name}"><img src="${d.img}" alt="${d.name}"></div>` : ''}
+      <div>
+        <div class="dish-head">
+          <h4>${d.name}</h4>
+          <span class="dish-rank">NO.${d.rank}</span>
+        </div>
+        <div class="tags" style="align-items:center">
+          <span class="dish-stars">${d.stars}</span>
+          <span class="tag ${d.acceptCls}">接受度：${d.accept}</span>
+          <span class="tag">${d.cat}</span>
+        </div>
+        <p style="font-size:13px;color:var(--ink-2);line-height:1.62;margin:6px 0">${d.desc}</p>
+        <div class="dish-tip">${d.tip}</div>
+        <div class="links" style="justify-content:space-between;align-items:center">
+          <span style="font-size:12px;color:var(--sub)">代表老店：${d.store}</span>
+          <a class="go" href="${amapUrl(d.nav)}">导航去吃</a>
+        </div>
+      </div>
+    </div>
+  `).join('');
+};
+
+// ==================== 8. 渲染口碑红黑榜 ====================
+const renderReviews = () => {
+  const spotEl = document.getElementById('spotReviewGrid');
+  const foodEl = document.getElementById('foodReviewGrid');
+  if (spotEl) {
+    spotEl.innerHTML = SPOT_REVIEWS.map((r) => `
+      <div class="rb-card">
+        <h4><span>${r.name}</span><span class="tag gold">${r.score}</span></h4>
+        <div class="review-split">
+          <div class="rbox pro"><b>✅ 红榜高赞</b>${r.pro}</div>
+          <div class="rbox con"><b>⚠️ 黑榜吐槽</b>${r.con}</div>
+        </div>
+        <div class="rb-solve"><strong>${r.solve}</strong></div>
+      </div>
+    `).join('');
+  }
+  if (foodEl) {
+    foodEl.innerHTML = FOOD_REVIEWS.map((r) => `
+      <div class="rb-card">
+        <h4><span>${r.name}</span><span class="tag teal">${r.score}</span></h4>
+        <div class="shop-bars" style="grid-template-columns:1fr 1fr">
+          <div class="sbar">排队压力 ${r.q}<div class="sbar-track"><i style="width:${r.q}%;background:var(--main)"></i></div></div>
+          <div class="sbar">游客友好 ${r.f}<div class="sbar-track"><i style="width:${r.f}%;background:var(--ok)"></i></div></div>
+        </div>
+        <div class="review-split">
+          <div class="rbox pro"><b>✅ 网友夸点</b>${r.pro}</div>
+          <div class="rbox con"><b>⚠️ 真实槽点</b>${r.con}</div>
+        </div>
+      </div>
+    `).join('');
+  }
+};
+
+// ==================== 9. 交互式预算与行前清单 ====================
+const updateBudgetSummary = () => {
+  const checkedItems = BUDGET_ITEMS.filter((it) => {
+    const el = document.getElementById(`bg_${it.id}`);
+    return el ? el.checked : it.checked;
+  });
+  const totalMin = checkedItems.reduce((sum, it) => sum + it.min, 0);
+  const totalMax = checkedItems.reduce((sum, it) => sum + it.max, 0);
+  const totalEl = document.getElementById('budgetTotal');
+  const perEl = document.getElementById('budgetPer');
+  const bdEl = document.getElementById('budgetBreakdown');
+  if (!totalEl || !perEl || !bdEl) return;
+
+  const fmt = (n) => `¥${n.toLocaleString('zh-CN')}`;
+  totalEl.textContent = totalMin === totalMax ? fmt(totalMin) : `${fmt(totalMin)} – ${fmt(totalMax)}`;
+  const perMin = Math.round(totalMin / 3);
+  const perMax = Math.round(totalMax / 3);
+  perEl.textContent = perMin === perMax
+    ? `人均约 ${fmt(perMin)} / 人（不含房费）`
+    : `人均约 ${fmt(perMin)} – ${fmt(perMax)} / 人（不含房费）`;
+  bdEl.textContent = `已选 ${checkedItems.length} 项 · 其中高铁票固定 ¥1,842（已支付）`;
+};
+
+const renderBudget = () => {
+  const listEl = document.getElementById('budgetList');
+  if (!listEl) return;
+  listEl.innerHTML = BUDGET_ITEMS.map((it) => {
+    const priceTxt = it.min === it.max ? `¥${it.min}` : `¥${it.min}–${it.max}`;
+    return `
+      <div class="budget-row">
+        <label>
+          <input type="checkbox" id="bg_${it.id}" ${it.checked ? 'checked' : ''} ${it.locked ? 'disabled' : ''}>
+          <span>${it.label}</span>
+        </label>
+        <strong class="tabular" style="white-space:nowrap;color:var(--main)">${priceTxt}</strong>
+      </div>
+    `;
+  }).join('');
+  [...listEl.querySelectorAll('input[type=checkbox]')].forEach((cb) => {
+    cb.addEventListener('change', updateBudgetSummary);
+  });
+  updateBudgetSummary();
+};
+
+const renderChecklist = () => {
+  const wrap = document.getElementById('checklistItems');
+  const textEl = document.getElementById('progressText');
+  const barEl = document.getElementById('progressBar');
+  if (!wrap) return;
+
+  wrap.innerHTML = CHECKLIST.map((txt, idx) => {
+    let saved = false;
+    try { saved = localStorage.getItem(`${STORAGE_CHECK}${idx}`) === '1'; } catch {}
+    return `
+      <label class="check-item ${saved ? 'done' : ''}">
+        <input type="checkbox" data-idx="${idx}" ${saved ? 'checked' : ''}>
+        <span>${txt}</span>
+      </label>
+    `;
+  }).join('');
+
+  const refresh = () => {
+    const cbs = [...wrap.querySelectorAll('input[type=checkbox]')];
+    const doneCnt = cbs.filter((cb) => cb.checked).length;
+    cbs.forEach((cb) => cb.closest('label')?.classList.toggle('done', cb.checked));
+    if (textEl) textEl.textContent = `已完成 ${doneCnt} / ${cbs.length}`;
+    if (barEl) barEl.style.width = `${Math.round((doneCnt / Math.max(cbs.length, 1)) * 100)}%`;
+  };
+
+  [...wrap.querySelectorAll('input[type=checkbox]')].forEach((cb) => {
+    cb.addEventListener('change', () => {
+      try { localStorage.setItem(`${STORAGE_CHECK}${cb.dataset.idx}`, cb.checked ? '1' : '0'); } catch {}
+      refresh();
+    });
+  });
+  refresh();
+};
+
+// ==================== 10. 全局交互初始化 ====================
+const initEvents = () => {
+  // 主导航切换
+  [...document.querySelectorAll('#mainTabs .nav-tab')].forEach((btn) => {
+    btn.addEventListener('click', () => switchView(btn.dataset.view ?? 'overview'));
+  });
+  // Hero 快捷跳转
+  [...document.querySelectorAll('[data-jump]')].forEach((btn) => {
+    btn.addEventListener('click', () => switchView(btn.dataset.jump ?? 'overview'));
+  });
+  // 总览 3 日卡片跳转
+  [...document.querySelectorAll('[data-goto-day]')].forEach((card) => {
+    card.addEventListener('click', () => {
+      currentDayTab = card.dataset.gotoDay ?? '1';
+      [...document.querySelectorAll('#dayPills .pill')].forEach((p) =>
+        p.classList.toggle('on', p.dataset.daytab === currentDayTab)
+      );
+      renderDaily();
+      switchView('daily');
+    });
+  });
+  // 地图日期筛选
+  [...document.querySelectorAll('#mapFilters .map-chip')].forEach((chip) => {
+    chip.addEventListener('click', () => {
+      currentMapDay = chip.dataset.day ?? 'all';
+      [...document.querySelectorAll('#mapFilters .map-chip')].forEach((c) =>
+        c.classList.toggle('on', c.dataset.day === currentMapDay)
+      );
+      renderMap();
+    });
+  });
+  // 逐日详单子切换
+  [...document.querySelectorAll('#dayPills .pill')].forEach((p) => {
+    p.addEventListener('click', () => {
+      currentDayTab = p.dataset.daytab ?? '1';
+      [...document.querySelectorAll('#dayPills .pill')].forEach((b) =>
+        b.classList.toggle('on', b.dataset.daytab === currentDayTab)
+      );
+      renderDaily();
+    });
+  });
+  // 随路吃实时搜索
+  document.getElementById('shopSearch')?.addEventListener('input', renderShops);
+
+  // 暗夜/宣纸主题切换
+  const themeBtn = document.getElementById('themeToggle');
+  const applyTheme = (isDark) => {
+    document.documentElement.classList.toggle('dark', isDark);
+    if (themeBtn) themeBtn.innerHTML = isDark ? '☀ <span class="hide-sm">宣纸</span>' : '◐ <span class="hide-sm">暗夜</span>';
+  };
+  let savedDark = false;
+  try { savedDark = localStorage.getItem(STORAGE_THEME) === 'dark'; } catch {}
+  applyTheme(savedDark);
+  themeBtn?.addEventListener('click', () => {
+    const nextDark = !document.documentElement.classList.contains('dark');
+    applyTheme(nextDark);
+    try { localStorage.setItem(STORAGE_THEME, nextDark ? 'dark' : 'light'); } catch {}
+  });
+
+  // 打印/导出 PDF
+  document.getElementById('printBtn')?.addEventListener('click', () => window.print());
+
+  // 回到顶部
+  const backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', () => {
+    backTop?.classList.toggle('on', window.scrollY > 360);
+  }, { passive: true });
+  backTop?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // 灯箱事件委托（覆盖动态渲染的卡片图）
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightboxImg');
+  const lbCap = document.getElementById('lightboxCap');
+  document.addEventListener('click', (e) => {
+    const trigger = e.target?.closest?.('[data-lightbox]');
+    if (trigger && lb && lbImg && lbCap) {
+      lbImg.src = trigger.dataset.lightbox ?? '';
+      lbCap.textContent = trigger.dataset.cap ?? '';
+      lb.classList.add('on');
+    } else if (e.target === lb || e.target === lbImg || e.target === lbCap) {
+      lb?.classList.remove('on');
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') lb?.classList.remove('on');
+  });
+};
+
+// 启动渲染
+bindStaticNavLinks();
+renderMap();
+renderMapPanel(currentMapNode);
+renderStrategies();
+renderDaily();
+renderZones();
+renderShops();
+renderFoodGallery();
+renderDishPills();
+renderDishes();
+renderReviews();
+renderBudget();
+renderChecklist();
+initEvents();
+</script>
+</body>
+</html>
